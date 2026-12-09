@@ -3,6 +3,11 @@
 GitHub repos worth a sysadmin's attention, scored for real usefulness and deploy-safety, plus the
 APIs, MCP servers and skills that make an IT stack ready for agents.
 
+**Live dashboard: https://angrod.github.io/it-ai-baseline/**
+([Trending](https://angrod.github.io/it-ai-baseline/#trending) ·
+[IT Ops lens](https://angrod.github.io/it-ai-baseline/#lens) ·
+[AI-Ready Baseline](https://angrod.github.io/it-ai-baseline/#baseline)). Refreshed weekly.
+
 Inspired by Scribes' [Top GitHub repos for marketing & comms](https://wearescribes.xyz/top-github-repos-marketing-communications/),
 with two IT-specific changes: a **trust badge**, because adopting an IT tool usually means handing it an
 admin token, and an **AI-Ready Baseline** matrix, because the goal isn't only "what's hot" but "what
