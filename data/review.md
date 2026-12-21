@@ -1,30 +1,28 @@
-# Weekly refresh: 2026-11-16
+# Weekly refresh: 2026-12-15
 
 Review the changes below. To change a score, tag or note, edit `curation/overrides.yaml` in this PR; overrides beat Claude's first pass.
 
 | Candidates | IT-relevant | Passed gate | Scored by Claude this run | Needs review |
 |---|---|---|---|---|
-| 1470 | 712 | 209 | 13 | 0 |
+| 1460 | 723 | 222 | 9 | 0 |
 
 ## IT Ops lens changes
 
-- ⬆️ **crowdsecurity/crowdsec** entered at #10
-- ⬇️ glpi-project/glpi left the top 15
+- ⬆️ **macadmins/nudge** entered at #12
+- ⬆️ **CISOfy/lynis** entered at #15
+- ⬇️ crowdsecurity/crowdsec left the top 15
+- ⬇️ prowler-cloud/prowler left the top 15
 
 ## Scored by Claude this run
 
 | Repo | Fit | Tags | Trust | Why for sysadmins |
 |---|---|---|---|---|
-| [jm33-m0/emp3r0r](https://github.com/jm33-m0/emp3r0r) | 0 | identity, security, agent | pilot | This is an offensive C2/post-exploitation framework for red teaming and malware operations, not a tool for administering IT systems. |
-| [fleetdm/fleet](https://github.com/fleetdm/fleet) | 3 | endpoint, patching, security, automation | pilot | Open-source MDM and osquery-based device management for macOS, Windows, Linux, iOS and Android. It covers inventory, software deployment, patching, CIS benchmark checks and GitOps-managed configuration. |
-| [zinggAI/zingg](https://github.com/zinggAI/zingg) | 1 | endpoint | production | Spark-based ML entity resolution for deduplicating customer/master data. 'Identity resolution' here means customer records, not IAM; marginal use for deduping exported user or asset lists. |
-| [Bytedesk/bytedesk](https://github.com/Bytedesk/bytedesk) | 1 | helpdesk | pilot | Self-hosted omnichannel customer-service platform with ticketing, SLA tracking and a knowledge base; built for external customer support rather than internal IT, though it could serve as a basic ticket desk. |
-| [GroundedCoreAI/nexusdesk](https://github.com/GroundedCoreAI/nexusdesk) | 1 | helpdesk, agent | pilot | Self-hosted AI agent platform aimed at external customer support with RAG knowledge bases and ticketing; could be adapted into an internal IT helpdesk bot but has no built-in IT system integrations. |
-| [pipeshub-ai/pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai) | 1 | saas, helpdesk, agent | production | Self-hosted enterprise search and RAG platform that indexes Slack, Google Drive, Microsoft 365, Jira and Confluence with permission sync. IT may deploy or run it as an internal knowledge or helpdesk answer layer, but it is not an admin tool. |
-| [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) | 2 | network, automation | production | One-command shell scripts that deploy 700+ services as LXC containers or VMs on Proxmox VE, plus host post-install and maintenance tooling. Most relevant to admins running Proxmox infrastructure. |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 2 | security, network | production | Template-based vulnerability scanner for checking internal and external hosts, web apps, DNS and TLS for known CVEs and misconfigurations. It is useful for periodic exposure checks, but it is security-team oriented. |
-| [kubescape/kubescape](https://github.com/kubescape/kubescape) | 1 | security, network, agent | production | Scans Kubernetes clusters, manifests and images against CIS, NSA-CISA and MITRE baselines for misconfigurations and CVEs. This is useful only where IT runs Kubernetes, which is mostly platform/DevOps territory. |
-| [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) | 3 | security, network | production | Log-based IDS/IPS and WAF that detects brute force, port scans and web scans on Linux/Windows servers and blocks malicious IPs at firewalls or reverse proxies. A fail2ban replacement with a shared community blocklist. |
-| [gravitational/teleport](https://github.com/gravitational/teleport) | 2 | identity, security, network | production | Self-hosted access proxy that puts SSH, RDP, Kubernetes and database access behind SSO with Okta or Entra ID, short-lived certificates, JIT access requests and session recording for audit. |
-| [meshery/meshery](https://github.com/meshery/meshery) | 1 | network, automation | production | Kubernetes multi-cluster management platform with visual GitOps design and dry-run deployments. Useful only to IT teams that run Kubernetes infrastructure; it does not touch identity, endpoint or SaaS administration. |
-| [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | 2 | security | pilot | Library of 3000+ vendor-agnostic SIEM detection rules (Windows, Sysmon, cloud, compliance) that convert to Splunk, Elastic, Sentinel and other query languages for building detections. |
+| [xxh/xxh](https://github.com/xxh/xxh) | 1 | automation | pilot | Carries your preferred shell, dotfiles and tools (including osquery) to remote Linux hosts over SSH without root, which is handy when troubleshooting servers interactively. |
+| [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop) | 0 | saas | pilot | A personal desktop email client for Gmail, Microsoft 365 and IMAP/JMAP. It is an end-user productivity app, not a tool for administering tenants, devices or users. |
+| [kesslernity/awesome-copilot-studio-agents](https://github.com/kesslernity/awesome-copilot-studio-agents) | 1 | saas, agent | experimental | Prompt instruction sets for M365 Copilot declarative agents, mostly end-user writing and business roles. Useful to M365 admins as sample agents when piloting Copilot, but they automate no admin task. |
+| [VoltiusApp/voltius](https://github.com/VoltiusApp/voltius) | 2 | security, network, automation, agent | production | Cross-platform SSH/SFTP/RDP/VNC client with encrypted vault, team credential sharing, jump hosts and MDM-pushable policy for day-to-day remote server and desktop administration. |
+| [borgbase/vykar](https://github.com/borgbase/vykar) | 1 | security, network | pilot | Encrypted, deduplicated file backup tool for servers and workstations with scheduling, retention and append-only storage. It is explicitly not production-ready yet, so treat it as a tool to evaluate alongside Restic or Borg. |
+| [cloudposse/terraform-aws-iam-s3-user](https://github.com/cloudposse/terraform-aws-iam-s3-user) | 1 | identity, automation | pilot | Terraform module that creates an AWS IAM user with an inline S3 policy and an optional access key stored in SSM, for CI/CD or external systems that need bucket access. Cloud-infra focused, not core IT admin. |
+| [safing/portmaster](https://github.com/safing/portmaster) | 1 | security, network | pilot | Desktop application firewall for Windows/Linux with per-app network rules, secure DNS and connection monitoring; aimed at individual privacy, with no documented fleet management, so it is mainly useful for testing or investigating single hosts. |
+| [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) | 2 | identity, security | production | Self-hosted, passkey-only OIDC/OAuth2 identity provider that offers a simpler alternative to Keycloak for SSO into internal or self-hosted apps. It is useful for small orgs or labs, and is not a replacement for Okta or Entra ID. |
+| [Cloud-Architekt/EntraOps](https://github.com/Cloud-Architekt/EntraOps) | 3 | identity, endpoint, security, automation, agent | pilot | PowerShell module that inventories and classifies privileged role assignments across Entra ID, Intune, Defender XDR, Graph app roles and Azure RBAC by EAM tier, tracks them as code and feeds Sentinel for privilege reviews. |
