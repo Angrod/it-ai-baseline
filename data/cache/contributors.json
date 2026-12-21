@@ -8,20 +8,20 @@
     "fetched_at": "2026-10-29T04:39:32Z"
   },
   "abhinavxd/libredesk": {
-    "count": 40,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 46,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "agentic-community/mcp-gateway-registry": {
-    "count": 83,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 87,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "aixisstudio/snitch": {
     "count": 4,
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "aixisstudio/wiretap": {
-    "count": 4,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 6,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "ansible/ansible": {
     "count": 373,
@@ -29,11 +29,11 @@
   },
   "ansible/ansible-navigator": {
     "count": 61,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "anthropics/skills": {
     "count": 16,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "antonputra/tutorials": {
     "count": 89,
@@ -45,35 +45,35 @@
   },
   "aquasecurity/kube-bench": {
     "count": 164,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "aquasecurity/trivy": {
     "count": 440,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "armur-ai/pentest-swarm-ai": {
-    "count": 16,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 18,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "art-of-wifi/unifi-api-browser": {
     "count": 9,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "art-of-wifi/unifi-api-client": {
     "count": 11,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "ascit31/dark-moon": {
     "count": 13,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "automatedlab/automatedlab": {
     "count": 66,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "autopkg/autopkg": {
     "count": 55,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "badgerati/pode": {
     "count": 32,
@@ -81,27 +81,27 @@
   },
   "bartreardon/swiftdialog": {
     "count": 21,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "batfish/batfish": {
-    "count": 70,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 71,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "beenuar/aisoc": {
-    "count": 41,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 44,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "benthecyberone/copperhound": {
     "count": 0,
     "fetched_at": "2026-12-09T18:40:04Z"
   },
   "bert-janp/hunting-queries-detection-rules": {
-    "count": 20,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 21,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "bestpractical/rt": {
     "count": 78,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "bijomaru78/eccm": {
     "count": 1,
@@ -109,15 +109,15 @@
   },
   "bitwire-it/ipblocklist": {
     "count": 5,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "bivlked/amneziawg-installer": {
     "count": 4,
     "fetched_at": "2026-12-09T18:40:04Z"
   },
   "borgbase/vykar": {
-    "count": 6,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 7,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "bridgecrewio/checkov-action": {
     "count": 33,
@@ -125,19 +125,19 @@
   },
   "bytedesk/bytedesk": {
     "count": 4,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "capture0x/adstrike": {
     "count": 1,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "casdoor/casdoor": {
-    "count": 327,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 330,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "chainguard-dev/osquery-defense-kit": {
     "count": 13,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "chaitin/safeline": {
     "count": 27,
@@ -145,11 +145,11 @@
   },
   "cisagov/scubagear": {
     "count": 50,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "cisofy/lynis": {
     "count": 250,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "cloud-architekt/entraops": {
     "count": 6,
@@ -161,31 +161,31 @@
   },
   "cloudposse/terraform-aws-s3-bucket": {
     "count": 58,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "cmderdev/cmder": {
     "count": 126,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "codingwonders/dismtools": {
     "count": 1,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "combodo/itop": {
     "count": 57,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "community-scripts/proxmoxve": {
     "count": 466,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "community-vyprojects/vymanager": {
     "count": 19,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "compasssecurity/entrafalcon": {
     "count": 2,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "crossplane/crossplane": {
     "count": 291,
@@ -197,31 +197,31 @@
   },
   "crowdstrike/falcon-mcp": {
     "count": 34,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "crowdstrike/falconpy": {
-    "count": 50,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 54,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "cyb3rmik3/kql-threat-hunting-queries": {
     "count": 5,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "cyb3rxp/awesome-soc": {
     "count": 15,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "datacleaner/datacleaner": {
     "count": 33,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "dataplat/dbatools": {
     "count": 283,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "dbankscard/jamf-mcp-server": {
     "count": 3,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "dboudreau00/bruceedr-framework": {
     "count": 1,
@@ -232,28 +232,28 @@
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "defectdojo/django-defectdojo": {
-    "count": 351,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 352,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "deploymenttheory/terraform-provider-jamfpro": {
     "count": 27,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "dirkjanm/roadtools": {
     "count": 36,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "distr-sh/distr": {
     "count": 24,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "django-crm/django-crm": {
-    "count": 42,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 54,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "django-helpdesk/django-helpdesk": {
     "count": 151,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "docker-mailserver/docker-mailserver": {
     "count": 340,
@@ -261,19 +261,19 @@
   },
   "dotnet/dev-proxy": {
     "count": 28,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "drduh/macos-security-and-privacy-guide": {
     "count": 87,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "dromara/maxkey": {
-    "count": 45,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 47,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "ediwang/moonglade": {
     "count": 13,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "ehmo/gum": {
     "count": 0,
@@ -281,7 +281,7 @@
   },
   "emersonfelipesp/netbox-proxbox": {
     "count": 17,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "enms-automation/enms": {
     "count": 20,
@@ -289,15 +289,15 @@
   },
   "ep1cman/unifi-protect-backup": {
     "count": 19,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "evotecit/eventviewerx": {
     "count": 8,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "fabianishere/udm-iptv": {
     "count": 26,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "fatedier/frp": {
     "count": 143,
@@ -305,43 +305,43 @@
   },
   "faveosuite/faveo-helpdesk": {
     "count": 30,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "fleetdm/fleet": {
     "count": 413,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "fortinetdev/terraform-provider-fortios": {
     "count": 15,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "frappe/erpnext": {
-    "count": 279,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 278,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "frappe/helpdesk": {
     "count": 116,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "freescout-help-desk/freescout": {
-    "count": 102,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 112,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "future-architect/vuls": {
     "count": 127,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "gacwr/openuba": {
     "count": 5,
     "fetched_at": "2026-10-29T04:39:32Z"
   },
   "gam-team/gam": {
-    "count": 38,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 39,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "glpi-project/glpi": {
-    "count": 225,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 231,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "gnacho/netpulse": {
     "count": 9,
@@ -352,12 +352,12 @@
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "google/osv-scanner": {
-    "count": 137,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 139,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "google/osv.dev": {
-    "count": 115,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 118,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "googleworkspace/apps-script-oauth2": {
     "count": 42,
@@ -365,11 +365,11 @@
   },
   "googleworkspace/apps-script-samples": {
     "count": 66,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "googleworkspace/cli": {
-    "count": 44,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 45,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "googleworkspace/google-chat-samples": {
     "count": 28,
@@ -381,7 +381,7 @@
   },
   "googleworkspace/python-samples": {
     "count": 32,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "gravitational/teleport": {
     "count": 323,
@@ -389,179 +389,187 @@
   },
   "greenbone/openvas-scanner": {
     "count": 60,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "grokability/snipe-it": {
-    "count": 349,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 354,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "groundedcoreai/nexusdesk": {
     "count": 4,
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "guacsec/guac": {
-    "count": 86,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 88,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "h-mdm/hmdm-server": {
     "count": 11,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "hairyhenderson/gomplate": {
-    "count": 72,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 73,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "harmveenstra/powershellisfun": {
     "count": 8,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "hashicorp/terraform-provider-azurerm": {
     "count": 330,
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "helpcode-ai/anythingmcp": {
-    "count": 57,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 60,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "holo-routing/holo": {
-    "count": 20,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 22,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "hotcakex/harden-windows-security": {
     "count": 19,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "iainkay/ram-altman": {
     "count": 1,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "infobyte/faraday": {
-    "count": 43,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 44,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "installomator/installomator": {
-    "count": 332,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 337,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "jaegeral/security-apis": {
     "count": 46,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "jamf-concepts/mcp-hub": {
     "count": 7,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "jiwoochris/artex-global": {
     "count": 20,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "jkroepke/openvpn-auth-oauth2": {
     "count": 22,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "jm33-m0/emp3r0r": {
     "count": 11,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "jmpsec/osctrl": {
     "count": 18,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "juanfont/headscale": {
-    "count": 270,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 272,
+    "fetched_at": "2026-12-21T22:38:47Z"
+  },
+  "kamalyes/ransom-guard": {
+    "count": 1,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "kanidm/kanidm": {
-    "count": 157,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 161,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "karib0u/rustinel": {
     "count": 9,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "kchristensen/udm-le": {
     "count": 29,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "kdeldycke/awesome-iam": {
-    "count": 17,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 18,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "kesslernity/awesome-copilot-studio-agents": {
-    "count": 2,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 3,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "konoe-akitoshi/shumoku": {
     "count": 13,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "kubescape/kubescape": {
-    "count": 300,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 316,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "kyverno/kyverno": {
-    "count": 418,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 419,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "labnol/apps-script-starter": {
     "count": 11,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "labnol/unsubscribe-gmail": {
     "count": 3,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "lacs-project/sysknife": {
-    "count": 45,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 47,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "lazywinadmin/powershell": {
     "count": 6,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "lefayjey/linwinpwn": {
     "count": 11,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "lemker/unifi-os-server": {
     "count": 6,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "lethal-forensics/microsoft-analyzer-suite": {
     "count": 2,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "lissy93/networking-toolbox": {
     "count": 13,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "lissy93/web-check": {
-    "count": 41,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 42,
+    "fetched_at": "2026-12-21T22:38:47Z"
+  },
+  "liuxiaomingskm/cloud-sec-auditor": {
+    "count": 1,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "lkarlslund/adalanche": {
     "count": 1,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "m14r41/pentestingeverything": {
-    "count": 14,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 19,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "macadmins/nudge": {
     "count": 45,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "macjutsu/super": {
     "count": 6,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "maester365/maester": {
-    "count": 147,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 153,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "mafifrizi/ares": {
     "count": 2,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "mdecrevoisier/evtx-to-mitre-attack": {
     "count": 2,
@@ -569,111 +577,111 @@
   },
   "merill/lokka": {
     "count": 10,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "meshery/meshery": {
-    "count": 311,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 316,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "mhsanaei/3x-ui": {
-    "count": 330,
-    "fetched_at": "2026-11-24T02:14:31Z"
+    "count": 368,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "michaelgrafnetter/dsinternals": {
     "count": 13,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "micke-k/intunemanagement": {
     "count": 8,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "micromdm/micromdm": {
     "count": 53,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "microsoft/enterprisemcp": {
     "count": 6,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "microsoft/mcp": {
-    "count": 187,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 192,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "microsoft/shell-intune-samples": {
     "count": 59,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "microsoft365dsc/microsoft365dsc": {
-    "count": 169,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 170,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "microsoftgraph/microsoft-graph-docs-contrib": {
-    "count": 350,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 348,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "microsoftgraph/msgraph-sdk-javascript": {
     "count": 54,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "microsoftgraph/msgraph-sdk-powershell": {
     "count": 68,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "modelcontextprotocol/servers": {
     "count": 427,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "mthcht/awesome-lists": {
     "count": 15,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "mukul975/cve-mcp-server": {
     "count": 2,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "munki/munki": {
     "count": 108,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "nautobot/nautobot": {
-    "count": 321,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 324,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "netalertx/netalertx": {
-    "count": 165,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 169,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "netbox-community/devicetype-library": {
-    "count": 448,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 450,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "netbox-community/netbox": {
-    "count": 346,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 347,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "netbox-community/netbox-docker": {
     "count": 110,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "netbox-community/netbox-topology-views": {
     "count": 29,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "netbox-community/pynetbox": {
-    "count": 53,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 54,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "netboxlabs/netbox-mcp-server": {
-    "count": 24,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 28,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "netdata/netdata": {
     "count": 400,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "nh-red-team/rusthound": {
     "count": 9,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "nimbra-mail/desktop": {
     "count": 8,
@@ -681,79 +689,79 @@
   },
   "normation/rudder": {
     "count": 37,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "nozaq/terraform-aws-secure-baseline": {
     "count": 32,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "oauth2-proxy/oauth2-proxy": {
     "count": 415,
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "okta/okta-mcp-server": {
-    "count": 8,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 9,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "okta/okta-sdk-python": {
     "count": 29,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "okta/terraform-provider-okta": {
-    "count": 142,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 144,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "olivetin/olivetin": {
     "count": 36,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "open-policy-agent/opa": {
     "count": 416,
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "opsmill/infrahub": {
-    "count": 69,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 70,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "orange-cyberdefense/goad": {
     "count": 41,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "osquery/osquery": {
-    "count": 383,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 385,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "ossf/scorecard": {
-    "count": 192,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 191,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "outflanknl/redelk": {
     "count": 17,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "owasp/nettacker": {
-    "count": 87,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 88,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "pablosnt/rekono": {
     "count": 6,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "patchmon/patchmon": {
     "count": 41,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "patrowl/patrowlmanager": {
-    "count": 13,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 12,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "pegaprox/project-pegaprox": {
     "count": 32,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "pennyw0rth/netexec": {
-    "count": 210,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 212,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "pipeshub-ai/pipeshub-ai": {
     "count": 97,
@@ -761,19 +769,19 @@
   },
   "plumhound/plumhound": {
     "count": 16,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "pnp/cli-microsoft365": {
     "count": 159,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "pnp/list-formatting": {
     "count": 116,
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "pnp/powershell": {
-    "count": 177,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 179,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "pocket-id/pocket-id": {
     "count": 113,
@@ -781,71 +789,71 @@
   },
   "powershell/psresourceget": {
     "count": 42,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "powershellorg/plaster": {
     "count": 36,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "powershellorg/pskoans": {
     "count": 47,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "pranshuparmar/witr": {
     "count": 47,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "project-copacetic/copacetic": {
-    "count": 66,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 69,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "projectdiscovery/nuclei": {
     "count": 308,
     "fetched_at": "2026-12-09T18:40:04Z"
   },
   "prowler-cloud/prowler": {
-    "count": 400,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 398,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "psake/psake": {
     "count": 75,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "psappdeploytoolkit/psappdeploytoolkit": {
     "count": 67,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "psmux/psmux": {
     "count": 56,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "pythops/oryx": {
     "count": 8,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "quackbackio/quackback": {
     "count": 22,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "rackulalives/rackula": {
-    "count": 13,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 15,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "rana-gmbh/netfluss": {
-    "count": 5,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 6,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "raphire/win11debloat": {
-    "count": 43,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 46,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "reconmap/reconmap": {
-    "count": 10,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 13,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "rmbolger/posh-acme": {
-    "count": 88,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 89,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "romanitho/winget-autoupdate": {
     "count": 51,
@@ -853,15 +861,15 @@
   },
   "rubysec/bundler-audit": {
     "count": 63,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "rushb-fr/freekiosk": {
-    "count": 27,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 30,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "ruudmens/lazyadmin": {
     "count": 16,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "s1ckb0y1337/active-directory-exploitation-cheat-sheet": {
     "count": 12,
@@ -869,87 +877,91 @@
   },
   "safe3/openresty-manager": {
     "count": 1,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "safing/portmaster": {
     "count": 18,
     "fetched_at": "2026-12-15T12:01:45Z"
   },
+  "sagarbiswas-multihat/penetration-testing-roadmap": {
+    "count": 1,
+    "fetched_at": "2026-12-21T22:38:47Z"
+  },
   "sebadob/rauthy": {
-    "count": 81,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 84,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "seearms/keystone": {
-    "count": 22,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 28,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "sharepoint/sp-dev-docs": {
-    "count": 397,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 396,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "sherifabdlnaby/elastdocker": {
     "count": 10,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "sierrasoftworks/tailscale-unifi": {
     "count": 22,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "silverhack/monkey365": {
     "count": 9,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "sirkirby/unifi-mcp": {
-    "count": 66,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 73,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "skiptotheendpoint/openintunebaseline": {
     "count": 8,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "snailsploit/claude-red": {
     "count": 11,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "snipe/snipe-it": {
     "count": 335,
     "fetched_at": "2026-10-29T04:39:32Z"
   },
   "softeria/ms-365-mcp-server": {
-    "count": 92,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 94,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "srl-labs/containerlab": {
-    "count": 218,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 221,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "stackql/stackql": {
-    "count": 39,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 46,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "stefanchumba-netizen/mister-release-manager": {
     "count": 2,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "stevegilham/altcover": {
     "count": 8,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "t0pcyber/hawk": {
     "count": 16,
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "tailscale/tailscale": {
-    "count": 381,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 385,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "taylorwilsdon/google_workspace_mcp": {
-    "count": 210,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 222,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "tenzir/tenzir": {
     "count": 50,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "terraform-aws-modules/terraform-aws-iam": {
     "count": 151,
@@ -957,111 +969,111 @@
   },
   "the-art-of-hacking/h4cker": {
     "count": 70,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "the-viper-one/psmapexec": {
     "count": 5,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "threathunters-io/laurel": {
-    "count": 17,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 16,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "timhartmann7/omnyssh": {
     "count": 8,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "tmatens/compose-lint": {
     "count": 9,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "tngan/samlify": {
     "count": 63,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "tonyphipps/siem": {
     "count": 6,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "topscoder/nuclei-wordfence-cve": {
     "count": 4,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "turbot/tailpipe": {
     "count": 13,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "turroks/cve_prioritizer": {
     "count": 5,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "ucs-care-group/mailcraft": {
     "count": 52,
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "ucslabs/mailcraft": {
-    "count": 96,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 113,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "unpoller/unpoller": {
-    "count": 62,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 64,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "useopendesk/opendesk": {
-    "count": 19,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 25,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "utmstack/utmstack": {
     "count": 17,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "v-t-v/reins": {
     "count": 2,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "vgrem/office365-rest-python-client": {
     "count": 59,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "vibber-ai/fastapi-azure-auth": {
     "count": 32,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "victoriametrics/victorialogs": {
     "count": 369,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "vigil-soc/vigil": {
     "count": 33,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "voltiusapp/voltius": {
-    "count": 15,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 20,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "wazuh/wazuh": {
     "count": 207,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "willswire/unifi-ddns": {
     "count": 30,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "windshiftapp/core": {
     "count": 22,
     "fetched_at": "2026-11-24T02:14:31Z"
   },
   "windshiftapp/windshift": {
-    "count": 29,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 32,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "wireguard/wireguard-go": {
     "count": 38,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "xtls/xray-core": {
-    "count": 285,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 289,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "xxh/xxh": {
     "count": 26,
@@ -1069,23 +1081,23 @@
   },
   "yuezk/globalprotect-openconnect": {
     "count": 57,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "zammad/zammad": {
-    "count": 163,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "count": 162,
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "zinggai/zingg": {
     "count": 34,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "zitadel/zitadel": {
     "count": 255,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "znuny/znuny": {
     "count": 100,
-    "fetched_at": "2026-12-09T18:40:04Z"
+    "fetched_at": "2026-12-21T22:38:47Z"
   },
   "zoicware/removewindowsai": {
     "count": 6,
