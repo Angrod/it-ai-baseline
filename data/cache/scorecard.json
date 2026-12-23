@@ -8,11 +8,11 @@
     "score": null
   },
   "abhinavxd/libredesk": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "agentic-community/mcp-gateway-registry": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "aixisstudio/snitch": {
@@ -20,7 +20,7 @@
     "score": null
   },
   "aixisstudio/wiretap": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "ansible/ansible": {
@@ -28,11 +28,11 @@
     "score": 7.1
   },
   "ansible/ansible-navigator": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 7.6
   },
   "anthropics/skills": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "antonputra/tutorials": {
@@ -44,59 +44,59 @@
     "score": 7.4
   },
   "aquasecurity/kube-bench": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.2
   },
   "aquasecurity/trivy": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.4
   },
   "armur-ai/pentest-swarm-ai": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "art-of-wifi/unifi-api-browser": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 2.9
   },
   "art-of-wifi/unifi-api-client": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.2
   },
   "ascit31/dark-moon": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "automatedlab/automatedlab": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 2.3
   },
   "autopkg/autopkg": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": null
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 3.8
   },
   "badgerati/pode": {
     "fetched_at": "2026-11-09T23:47:45Z",
     "score": 4.4
   },
   "batfish/batfish": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.8
   },
   "beenuar/aisoc": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 5.8
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 5.7
   },
   "benthecyberone/copperhound": {
     "fetched_at": "2026-12-09T18:40:04Z",
     "score": null
   },
   "bert-janp/hunting-queries-detection-rules": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "bestpractical/rt": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.3
   },
   "bijomaru78/eccm": {
@@ -104,7 +104,7 @@
     "score": null
   },
   "bitwire-it/ipblocklist": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "bivlked/amneziawg-installer": {
@@ -112,7 +112,7 @@
     "score": null
   },
   "borgbase/vykar": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "bridgecrewio/checkov-action": {
@@ -120,19 +120,19 @@
     "score": null
   },
   "bytedesk/bytedesk": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "capture0x/adstrike": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "casdoor/casdoor": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "chainguard-dev/osquery-defense-kit": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "chaitin/safeline": {
@@ -140,12 +140,12 @@
     "score": null
   },
   "cisagov/scubagear": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "cisofy/lynis": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 5.2
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 5.0
   },
   "cloud-architekt/entraops": {
     "fetched_at": "2026-12-15T12:01:45Z",
@@ -156,31 +156,31 @@
     "score": null
   },
   "cloudposse/terraform-aws-s3-bucket": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "cmderdev/cmder": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.0
   },
   "codingwonders/dismtools": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "combodo/itop": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.4
   },
   "community-scripts/proxmoxve": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "community-vyprojects/vymanager": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "compasssecurity/entrafalcon": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "crossplane/crossplane": {
@@ -192,31 +192,31 @@
     "score": 7.3
   },
   "crowdstrike/falcon-mcp": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "crowdstrike/falconpy": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 8.4
   },
   "cyb3rmik3/kql-threat-hunting-queries": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "cyb3rxp/awesome-soc": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "datacleaner/datacleaner": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.8
   },
   "dataplat/dbatools": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "dbankscard/jamf-mcp-server": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "dboudreau00/bruceedr-framework": {
@@ -228,47 +228,47 @@
     "score": null
   },
   "defectdojo/django-defectdojo": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.4
   },
   "deploymenttheory/terraform-provider-jamfpro": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "dirkjanm/roadtools": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 2.9
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 3.0
   },
   "distr-sh/distr": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "django-crm/django-crm": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "django-helpdesk/django-helpdesk": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 6.2
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 6.9
   },
   "docker-mailserver/docker-mailserver": {
     "fetched_at": "2026-11-09T23:47:45Z",
     "score": 5.8
   },
   "dotnet/dev-proxy": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "drduh/macos-security-and-privacy-guide": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.0
   },
   "dromara/maxkey": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "ediwang/moonglade": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.2
   },
   "ehmo/gum": {
@@ -276,7 +276,7 @@
     "score": null
   },
   "emersonfelipesp/netbox-proxbox": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "enms-automation/enms": {
@@ -284,15 +284,15 @@
     "score": 2.1
   },
   "ep1cman/unifi-protect-backup": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.2
   },
   "evotecit/eventviewerx": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "fabianishere/udm-iptv": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "fatedier/frp": {
@@ -300,44 +300,44 @@
     "score": 5.4
   },
   "faveosuite/faveo-helpdesk": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "fleetdm/fleet": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 8.6
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 8.4
   },
   "fortinetdev/terraform-provider-fortios": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "frappe/erpnext": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.6
   },
   "frappe/helpdesk": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "freescout-help-desk/freescout": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "future-architect/vuls": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 8.7
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 8.6
   },
   "gacwr/openuba": {
     "fetched_at": "2026-10-29T04:39:32Z",
     "score": null
   },
   "gam-team/gam": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.6
   },
   "glpi-project/glpi": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": null
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 8.1
   },
   "gnacho/netpulse": {
     "fetched_at": "2026-12-09T18:40:04Z",
@@ -348,23 +348,23 @@
     "score": null
   },
   "google/osv-scanner": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 8.6
   },
   "google/osv.dev": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 9.2
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 9.0
   },
   "googleworkspace/apps-script-oauth2": {
     "fetched_at": "2026-12-09T18:40:04Z",
     "score": 4.7
   },
   "googleworkspace/apps-script-samples": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": null
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 4.8
   },
   "googleworkspace/cli": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "googleworkspace/google-chat-samples": {
@@ -376,7 +376,7 @@
     "score": 5.3
   },
   "googleworkspace/python-samples": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.5
   },
   "gravitational/teleport": {
@@ -384,11 +384,11 @@
     "score": 5.6
   },
   "greenbone/openvas-scanner": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "grokability/snipe-it": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "groundedcoreai/nexusdesk": {
@@ -396,19 +396,19 @@
     "score": null
   },
   "guacsec/guac": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 8.7
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 8.5
   },
   "h-mdm/hmdm-server": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "hairyhenderson/gomplate": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.2
   },
   "harmveenstra/powershellisfun": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "hashicorp/terraform-provider-azurerm": {
@@ -416,147 +416,155 @@
     "score": 7.8
   },
   "helpcode-ai/anythingmcp": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "holo-routing/holo": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "hotcakex/harden-windows-security": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "iainkay/ram-altman": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "infobyte/faraday": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.6
   },
   "installomator/installomator": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "jaegeral/security-apis": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "jamf-concepts/mcp-hub": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "jiwoochris/artex-global": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "jkroepke/openvpn-auth-oauth2": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "jm33-m0/emp3r0r": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.1
   },
   "jmpsec/osctrl": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.9
   },
   "juanfont/headscale": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.8
   },
+  "kamalyes/ransom-guard": {
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": null
+  },
   "kanidm/kanidm": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.9
   },
   "karib0u/rustinel": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "kchristensen/udm-le": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "kdeldycke/awesome-iam": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "kesslernity/awesome-copilot-studio-agents": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "konoe-akitoshi/shumoku": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 6.4
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 7.7
   },
   "kubescape/kubescape": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 8.0
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 8.5
   },
   "kyverno/kyverno": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 7.8
   },
   "labnol/apps-script-starter": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": null
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 3.1
   },
   "labnol/unsubscribe-gmail": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "lacs-project/sysknife": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 8.5
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 8.6
   },
   "lazywinadmin/powershell": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.1
   },
   "lefayjey/linwinpwn": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "lemker/unifi-os-server": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "lethal-forensics/microsoft-analyzer-suite": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "lissy93/networking-toolbox": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "lissy93/web-check": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": null
+  },
+  "liuxiaomingskm/cloud-sec-auditor": {
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "lkarlslund/adalanche": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "m14r41/pentestingeverything": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "macadmins/nudge": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.5
   },
   "macjutsu/super": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "maester365/maester": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 7.3
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 7.5
   },
   "mafifrizi/ares": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "mdecrevoisier/evtx-to-mitre-attack": {
@@ -564,111 +572,111 @@
     "score": null
   },
   "merill/lokka": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "meshery/meshery": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 6.0
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 6.5
   },
   "mhsanaei/3x-ui": {
-    "fetched_at": "2026-11-24T02:14:31Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "michaelgrafnetter/dsinternals": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.8
   },
   "micke-k/intunemanagement": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "micromdm/micromdm": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.3
   },
   "microsoft/enterprisemcp": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "microsoft/mcp": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "microsoft/shell-intune-samples": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "microsoft365dsc/microsoft365dsc": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "microsoftgraph/microsoft-graph-docs-contrib": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "microsoftgraph/msgraph-sdk-javascript": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 7.1
   },
   "microsoftgraph/msgraph-sdk-powershell": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "modelcontextprotocol/servers": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "mthcht/awesome-lists": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "mukul975/cve-mcp-server": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "munki/munki": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.0
   },
   "nautobot/nautobot": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.7
   },
   "netalertx/netalertx": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "netbox-community/devicetype-library": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "netbox-community/netbox": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.5
   },
   "netbox-community/netbox-docker": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.4
   },
   "netbox-community/netbox-topology-views": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "netbox-community/pynetbox": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "netboxlabs/netbox-mcp-server": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "netdata/netdata": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 8.4
   },
   "nh-red-team/rusthound": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "nimbra-mail/desktop": {
@@ -676,11 +684,11 @@
     "score": null
   },
   "normation/rudder": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.6
   },
   "nozaq/terraform-aws-secure-baseline": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.2
   },
   "oauth2-proxy/oauth2-proxy": {
@@ -688,19 +696,19 @@
     "score": 4.6
   },
   "okta/okta-mcp-server": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "okta/okta-sdk-python": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": null
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 5.6
   },
   "okta/terraform-provider-okta": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.0
   },
   "olivetin/olivetin": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "open-policy-agent/opa": {
@@ -708,47 +716,47 @@
     "score": 7.8
   },
   "opsmill/infrahub": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "orange-cyberdefense/goad": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "osquery/osquery": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.8
   },
   "ossf/scorecard": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 8.6
   },
   "outflanknl/redelk": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.5
   },
   "owasp/nettacker": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 7.3
   },
   "pablosnt/rekono": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "patchmon/patchmon": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "patrowl/patrowlmanager": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.7
   },
   "pegaprox/project-pegaprox": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "pennyw0rth/netexec": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "pipeshub-ai/pipeshub-ai": {
@@ -756,11 +764,11 @@
     "score": null
   },
   "plumhound/plumhound": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "pnp/cli-microsoft365": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.2
   },
   "pnp/list-formatting": {
@@ -768,79 +776,79 @@
     "score": null
   },
   "pnp/powershell": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 6.3
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 6.4
   },
   "pocket-id/pocket-id": {
     "fetched_at": "2026-12-15T12:01:45Z",
     "score": null
   },
   "powershell/psresourceget": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "powershellorg/plaster": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "powershellorg/pskoans": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "pranshuparmar/witr": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "project-copacetic/copacetic": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 8.3
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 8.2
   },
   "projectdiscovery/nuclei": {
     "fetched_at": "2026-12-09T18:40:04Z",
     "score": 6.4
   },
   "prowler-cloud/prowler": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "psake/psake": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.1
   },
   "psappdeploytoolkit/psappdeploytoolkit": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.2
   },
   "psmux/psmux": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "pythops/oryx": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "quackbackio/quackback": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "rackulalives/rackula": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "rana-gmbh/netfluss": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "raphire/win11debloat": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "reconmap/reconmap": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "rmbolger/posh-acme": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.7
   },
   "romanitho/winget-autoupdate": {
@@ -848,15 +856,15 @@
     "score": null
   },
   "rubysec/bundler-audit": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.0
   },
   "rushb-fr/freekiosk": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "ruudmens/lazyadmin": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "s1ckb0y1337/active-directory-exploitation-cheat-sheet": {
@@ -864,71 +872,75 @@
     "score": null
   },
   "safe3/openresty-manager": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "safing/portmaster": {
     "fetched_at": "2026-12-15T12:01:45Z",
     "score": 3.7
   },
+  "sagarbiswas-multihat/penetration-testing-roadmap": {
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": null
+  },
   "sebadob/rauthy": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "seearms/keystone": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "sharepoint/sp-dev-docs": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 7.3
   },
   "sherifabdlnaby/elastdocker": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "sierrasoftworks/tailscale-unifi": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "silverhack/monkey365": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "sirkirby/unifi-mcp": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "skiptotheendpoint/openintunebaseline": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "snailsploit/claude-red": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "softeria/ms-365-mcp-server": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "srl-labs/containerlab": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 4.1
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": null
   },
   "stackql/stackql": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "stefanchumba-netizen/mister-release-manager": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "stevegilham/altcover": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.2
   },
   "swiftdialog/swiftdialog": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "t0pcyber/hawk": {
@@ -936,15 +948,15 @@
     "score": null
   },
   "tailscale/tailscale": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 7.8
   },
   "taylorwilsdon/google_workspace_mcp": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "tenzir/tenzir": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "terraform-aws-modules/terraform-aws-iam": {
@@ -952,43 +964,43 @@
     "score": 5.5
   },
   "the-art-of-hacking/h4cker": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.0
   },
   "the-viper-one/psmapexec": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "threathunters-io/laurel": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "timhartmann7/omnyssh": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "tmatens/compose-lint": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 8.4
   },
   "tngan/samlify": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.5
   },
   "tonyphipps/siem": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "topscoder/nuclei-wordfence-cve": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "turbot/tailpipe": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "turroks/cve_prioritizer": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "ucs-care-group/mailcraft": {
@@ -996,51 +1008,51 @@
     "score": 7.3
   },
   "ucslabs/mailcraft": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": 7.5
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 7.7
   },
   "unpoller/unpoller": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.1
   },
   "useopendesk/opendesk": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "utmstack/utmstack": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "v-t-v/reins": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "vgrem/office365-rest-python-client": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "vibber-ai/fastapi-azure-auth": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "victoriametrics/victorialogs": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "vigil-soc/vigil": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "voltiusapp/voltius": {
-    "fetched_at": "2026-12-09T18:40:04Z",
-    "score": null
+    "fetched_at": "2026-12-21T22:38:47Z",
+    "score": 5.5
   },
   "wazuh/wazuh": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 6.4
   },
   "willswire/unifi-ddns": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "windshiftapp/core": {
@@ -1048,15 +1060,15 @@
     "score": null
   },
   "windshiftapp/windshift": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "wireguard/wireguard-go": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 3.1
   },
   "xtls/xray-core": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 5.7
   },
   "xxh/xxh": {
@@ -1064,23 +1076,23 @@
     "score": 3.3
   },
   "yuezk/globalprotect-openconnect": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "zammad/zammad": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": 4.8
   },
   "zinggai/zingg": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "zitadel/zitadel": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "znuny/znuny": {
-    "fetched_at": "2026-12-09T18:40:04Z",
+    "fetched_at": "2026-12-21T22:38:47Z",
     "score": null
   },
   "zoicware/removewindowsai": {

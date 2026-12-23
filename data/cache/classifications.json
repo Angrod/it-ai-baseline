@@ -405,16 +405,16 @@
     "why": "GitHub Action that runs Checkov to scan Terraform, CloudFormation, Kubernetes and container images for misconfigurations; useful for IT teams managing infrastructure-as-code in GitHub repos."
   },
   "bytedesk/bytedesk": {
-    "classified_at": "2026-12-09T18:40:04Z",
-    "first_step": "Deploy the docker-compose stack on an isolated test VM, change the default admin/admin credentials immediately, and evaluate the ticket and knowledge base modules. Review the BSL/AGPL license terms before going further.",
+    "classified_at": "2026-12-21T22:38:47Z",
+    "first_step": "Deploy the docker-compose stack on an isolated test VM, change the default admin/admin password immediately, and evaluate the ticket and knowledge base modules.",
     "fit": 1,
-    "key": "3d0d819e11ac4863",
+    "key": "e535cd066c6080d7",
     "readonly_mode": null,
     "status": "scored",
     "tags": [
       "helpdesk"
     ],
-    "why": "Self-hosted omnichannel customer-service platform with ticketing, SLA tracking, knowledge base and AI chat. It is aimed at external customer support, though it could serve as an internal IT helpdesk with adaptation."
+    "why": "Self-hosted omnichannel customer-service platform with ticketing, SLA tracking and a knowledge base; aimed at external customer support rather than internal IT, but could serve as an IT helpdesk."
   },
   "capture0x/adstrike": {
     "classified_at": "2026-11-09T23:47:45Z",
@@ -977,19 +977,20 @@
     "why": "Self-hosted open source ticketing system (Laravel/PHP) that IT teams could run as an internal helpdesk; it is customer-support oriented, and the community edition lacks asset management."
   },
   "fleetdm/fleet": {
-    "classified_at": "2026-11-16T23:45:08Z",
-    "first_step": "Stand up a free Fleet instance in a lab and enroll a few test devices with fleetd to review inventory and CIS policy results before enabling any MDM or software deployment features.",
+    "classified_at": "2026-12-21T22:38:47Z",
+    "first_step": "Stand up a free Fleet instance in a lab and enroll a few test machines with only osquery telemetry, using the reporting to check inventory and CIS policies before turning on MDM features.",
     "fit": 3,
-    "key": "2d7ebcb318f107b3",
+    "key": "0d4cc38dde4c3fc8",
     "readonly_mode": null,
     "status": "scored",
     "tags": [
       "endpoint",
       "patching",
       "security",
-      "automation"
+      "automation",
+      "identity"
     ],
-    "why": "Open-source MDM and osquery-based device management for macOS, Windows, Linux, iOS and Android. It covers inventory, software deployment, patching, CIS benchmark checks and GitOps-managed configuration."
+    "why": "Open-source MDM and osquery-based device management for macOS, Windows, Linux, iOS and Android, covering software deployment, patching, CIS benchmark checks, vulnerability reporting and GitOps configuration."
   },
   "fortinetdev/terraform-provider-fortios": {
     "classified_at": "2026-11-02T00:16:40Z",
@@ -1485,6 +1486,19 @@
     ],
     "why": "Self-hosted Tailscale control server for running a WireGuard overlay VPN without the SaaS coordinator. Its stated scope is a single tailnet for personal or small-org use, so it fits labs and small teams more than enterprise remote access."
   },
+  "kamalyes/ransom-guard": {
+    "classified_at": "2026-12-21T22:38:47Z",
+    "first_step": "Run it on an isolated test VM in monitor-only mode with auto-response disabled to review alert quality and false positives.",
+    "fit": 1,
+    "key": "430b386be316ba1f",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "security",
+      "endpoint"
+    ],
+    "why": "Standalone Rust anti-ransomware EDR for Windows/macOS with honeypot canaries, behavior rules, and auto-suspend. It has no central management or MDM integration, and it is a trial-licensed single-vendor tool, so its value for fleet security is limited."
+  },
   "kanidm/kanidm": {
     "classified_at": "2026-10-29T04:39:32Z",
     "first_step": "Deploy a test instance in a container per the Kanidm book, then connect one non-critical app via OIDC or one Linux host via the unix client.",
@@ -1713,6 +1727,20 @@
       "network"
     ],
     "why": "Self-hosted web app that inspects a domain's DNS, TLS certificates, security headers, open ports and mail config. Useful for auditing your organization's public-facing sites and email domains."
+  },
+  "liuxiaomingskm/cloud-sec-auditor": {
+    "classified_at": "2026-12-21T22:38:47Z",
+    "first_step": "Run the CLI against the bundled samples/terraform-plan.json, then against a JSON export like `aws ec2 describe-security-groups` from a non-production account.",
+    "fit": 2,
+    "key": "89c3a46d140404d5",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "security",
+      "network",
+      "automation"
+    ],
+    "why": "Audits Terraform plans and AWS/GCP/Azure CLI exports for public exposure (open security groups, public buckets, admin IAM policies) with CIS references and SARIF output for CI gating."
   },
   "lkarlslund/adalanche": {
     "classified_at": "2026-10-29T04:39:32Z",
@@ -2803,6 +2831,18 @@
     ],
     "why": "Desktop application firewall for Windows/Linux with per-app network rules, secure DNS and connection monitoring; aimed at individual privacy, with no documented fleet management, so it is mainly useful for testing or investigating single hosts."
   },
+  "sagarbiswas-multihat/penetration-testing-roadmap": {
+    "classified_at": "2026-12-21T22:38:47Z",
+    "first_step": "Read the Active Directory track and home lab blueprint to build an isolated test lab for understanding attack paths against your directory.",
+    "fit": 1,
+    "key": "45e810c1eb3056cb",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "security"
+    ],
+    "why": "A pentest learning curriculum with lab guides, including Active Directory attack/defense and blue-team telemetry. It is useful for security upskilling but does not automate any admin task."
+  },
   "sandbox-quantum/switch": {
     "classified_at": "2026-11-24T02:14:31Z",
     "first_step": "Self-host it in a test Slack or Teams workspace with one agent and no connectors enabled, then review the admin controls for per-room access and connector permissions.",
@@ -3287,20 +3327,20 @@
     "why": "Self-hosted open-source SIEM/XDR that centralizes log collection, correlation, alerting and compliance reporting (HIPAA, SOC 2, CMMC) for servers, endpoints and SaaS sources."
   },
   "v-t-v/reins": {
-    "classified_at": "2026-12-09T18:40:04Z",
-    "first_step": "Run the Relay in Docker on an isolated lab network, enroll one disposable Windows VM, and connect using a viewer-role token to confirm that role is enforced as read-only.",
+    "classified_at": "2026-12-21T22:38:47Z",
+    "first_step": "Run the Relay in Docker on an isolated lab network, enroll one test VM, and use a viewer-role credential to list machines and run read-only commands before granting any MCP access.",
     "fit": 2,
-    "key": "248bb2f40917479b",
+    "key": "b5e9f09b5f66b456",
     "readonly_mode": true,
     "status": "scored",
     "tags": [
       "endpoint",
       "automation",
-      "agent",
       "security",
+      "agent",
       "network"
     ],
-    "why": "Self-hosted RMM for Windows/Linux fleets: remote PowerShell, service control, file transfer and batch dispatch over outbound-only agents, with RBAC, audit logs and an MCP server for AI agents."
+    "why": "Self-hosted RMM for Windows/Linux fleets: remote PowerShell, batch dispatch, file transfer and service control over outbound-only agents, with RBAC, audit chain and an MCP server for AI agents."
   },
   "vgrem/office365-rest-python-client": {
     "classified_at": "2026-10-29T04:39:32Z",
