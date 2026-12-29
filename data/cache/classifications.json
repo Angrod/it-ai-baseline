@@ -1,4 +1,18 @@
 {
+  "2hjaito/davish": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Install the desktop app, import one non-production host from ~/.ssh/config, and browse Monitor, Logs and Services without running any destructive actions.",
+    "fit": 2,
+    "key": "fd78556b7db370bb",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "network",
+      "automation",
+      "security"
+    ],
+    "why": "Agentless SSH desktop for managing Linux servers: services, logs, Docker, cron, packages, nginx and disk over SSH, with a command log it can export as a script. Aimed at Linux server ops rather than identity, MDM or SaaS stacks."
+  },
   "7wdn/7shell": {
     "classified_at": "2026-11-24T02:14:31Z",
     "first_step": "Install it on an admin workstation, connect to a lab host to try SSH, SFTP and the host monitor, and leave the MCP server off until you have reviewed its risk and approval rules.",
@@ -156,18 +170,28 @@
     ],
     "why": "Scans container images, filesystems, VM images, Kubernetes clusters and IaC for CVEs, misconfigurations and exposed secrets. Useful for vulnerability management on servers and infrastructure, less so for endpoint/SaaS stacks."
   },
+  "armanlife/arman-vpn-client": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "There is nothing to pilot. If it turns up on managed devices, review it against your acceptable-use policy and app blocklists.",
+    "fit": 0,
+    "key": "cc2376c9a6ec3006",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [],
+    "why": "Unofficial consumer VPN client that routes personal traffic through Mozilla's Firefox VPN servers. It does not manage corporate VPN, firewalls or endpoints, so it has no real use for IT administration."
+  },
   "armur-ai/pentest-swarm-ai": {
-    "classified_at": "2026-11-24T02:14:31Z",
-    "first_step": "Run self-hosted against a sandbox/CTF target you own using a local Ollama model, within strict scope guardrails.",
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Run it against one of the bundled vulnerable labs (Juice Shop, crAPI) locally with Ollama before pointing at any owned asset.",
     "fit": 2,
-    "key": "a0fdfd8ea8bf17c4",
+    "key": "f374b12b9b2bcc54",
     "readonly_mode": false,
     "status": "scored",
     "tags": [
       "security",
-      "automation"
+      "agent"
     ],
-    "why": "Autonomous AI pentesting swarm for web apps and APIs with verification oracles; useful for security teams running authorized vulnerability testing against their own assets."
+    "why": "Autonomous AI pentesting tool for web apps and REST/GraphQL APIs that exploits and proves vulnerabilities with PoCs; useful for security teams doing authorized app testing, also available as an MCP server."
   },
   "art-of-wifi/unifi-api-browser": {
     "classified_at": "2026-11-01T22:43:52Z",
@@ -195,17 +219,16 @@
     "why": "PHP client library for the UniFi Network Application API, useful for scripting device/client inventory, guest vouchers, stats and config on UniFi networks. Requires writing PHP code."
   },
   "ascit31/dark-moon": {
-    "classified_at": "2026-11-24T02:14:31Z",
-    "first_step": "Run against an isolated lab target (like OWASP Juice Shop) using a local LLM, not production.",
-    "fit": 2,
-    "key": "7dc253e80b19f120",
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Run it against an isolated lab target (e.g., Juice Shop VM) with a local LLM, never against production.",
+    "fit": 1,
+    "key": "7494a090a56fc45b",
     "readonly_mode": false,
     "status": "scored",
     "tags": [
-      "security",
-      "agent"
+      "security"
     ],
-    "why": "Autonomous AI pentesting tool for finding/exploiting vulnerabilities across web, AD, cloud and Kubernetes; useful for vulnerability assessment on authorized infrastructure."
+    "why": "Autonomous AI offensive pentesting framework for web/AD/cloud/K8s. Could help a security-minded admin test their own infrastructure, but it's an offensive red-team tool needing significant setup, expertise and caution."
   },
   "assafdori/bypass-mdm": {
     "classified_at": "2026-11-02T00:16:40Z",
@@ -317,6 +340,19 @@
     ],
     "why": "Ready-made KQL hunting and detection queries for Defender for Endpoint, Defender XDR, Entra ID, Office 365 and Sentinel, useful for adding detection coverage and running incident response."
   },
+  "bestbow35/rackward": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Run `./rackward --demo` locally to explore the built-in fake lab before pointing it at any real devices' read-only APIs.",
+    "fit": 2,
+    "key": "4ba6d83abb36e0ea",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "network",
+      "helpdesk"
+    ],
+    "why": "Self-hosted discovery tool that maps network topology to the switch port, tracks config changes, checks services, disks and backups, and alerts per root cause. It is aimed at homelabs but usable for small-office network inventory."
+  },
   "bestpractical/rt": {
     "classified_at": "2026-11-01T21:02:05Z",
     "first_step": "Install RT on a test VM using SQLite and the standalone rt-server, then trial one helpdesk queue with email intake.",
@@ -380,6 +416,19 @@
       "security"
     ],
     "why": "Encrypted, deduplicated file backup tool for servers and workstations with scheduling, retention and append-only storage. It is explicitly not production-ready yet, so treat it as a tool to evaluate alongside Restic or Borg."
+  },
+  "botpress/botpress": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Install the Botpress CLI and deploy a sample bot privately to a test workspace, connected to a sandbox Zendesk or Freshdesk instance.",
+    "fit": 1,
+    "key": "3f5728ca263a61ea",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "helpdesk",
+      "agent"
+    ],
+    "why": "SDK and integrations for building AI support agents on Botpress Cloud, with connectors for Zendesk, Freshdesk, Slack and Teams. Aimed at customer support, but could underpin an internal IT helpdesk bot."
   },
   "bregman-arie/devops-exercises": {
     "classified_at": "2026-11-02T00:16:40Z",
@@ -468,6 +517,19 @@
       "network"
     ],
     "why": "Self-hosted WAF and reverse proxy that blocks SQLi, XSS, bots and brute force and rate-limits traffic in front of internal or public web apps. It is useful for protecting self-hosted tools, but it is not tied to the identity, endpoint or SaaS stack."
+  },
+  "chocolatey-community/chocolatey-packages": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Review the package scripts for apps you deploy and test-install one in a disposable Windows VM before internalizing it to a private feed.",
+    "fit": 2,
+    "key": "4392f27b76e99340",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "patching",
+      "automation"
+    ],
+    "why": "Source for community-maintained Chocolatey packages with auto-update scripts; useful as reference when packaging or internalizing Windows apps for software deployment."
   },
   "cisagov/scubagear": {
     "classified_at": "2026-11-01T22:43:52Z",
@@ -758,6 +820,19 @@
     ],
     "why": "Terraform provider that manages Jamf Pro configuration (policies, groups, profiles, apps) as code, enabling version control, change review, drift detection and replication across tenants."
   },
+  "dexidp/dex": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Run dex locally with a static-password or test LDAP connector, then point a sandbox OIDC client or kubectl at it to verify the login flow and group claims.",
+    "fit": 2,
+    "key": "61fcc6eb87ae1854",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "identity",
+      "network"
+    ],
+    "why": "Federated OIDC provider that brokers logins from LDAP/AD, Entra ID, Google or GitHub to apps like Kubernetes and internal tools. Useful for adding SSO to apps lacking native IdP integration."
+  },
   "dirkjanm/roadtools": {
     "classified_at": "2026-10-29T04:39:32Z",
     "first_step": "Run roadrecon against your tenant with read-only Graph credentials to dump data to a local DB and explore in the GUI.",
@@ -835,17 +910,17 @@
     "why": "Developer tool that intercepts HTTP calls to simulate API errors and throttling, including Microsoft Graph rate limits. It can help test whether internal Graph automation scripts handle 429s and retries."
   },
   "drduh/macos-security-and-privacy-guide": {
-    "classified_at": "2026-11-01T21:02:05Z",
-    "first_step": "Read the FileVault, firewall and Gatekeeper sections and compare them against your current Jamf/Intune macOS profiles, using the NIST macOS Security Compliance Project for fleet-ready baselines.",
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Read the FileVault, firewall and Gatekeeper sections and compare them with your current Jamf/Intune macOS configuration profiles, testing any changes on a single test Mac.",
     "fit": 2,
-    "key": "2621a6db070a4abd",
+    "key": "cb685f83c0c00934",
     "readonly_mode": null,
     "status": "scored",
     "tags": [
-      "endpoint",
-      "security"
+      "security",
+      "endpoint"
     ],
-    "why": "Hardening reference for macOS covering FileVault, firewall/pf, Gatekeeper, SIP and logging; useful for drafting Mac security baselines, though aimed at individual users rather than MDM-managed fleets."
+    "why": "Reference guide for hardening individual macOS machines (FileVault, firewall, pf, Gatekeeper, SIP). Useful background for Mac admins writing baselines, but aimed at single users; it points orgs to NIST mSCP."
   },
   "dromara/maxkey": {
     "classified_at": "2026-11-24T02:14:31Z",
@@ -1526,6 +1601,18 @@
     ],
     "why": "Open-source endpoint detection agent that runs Sigma, YARA and IOC rules on Windows/Linux/macOS telemetry and writes ECS alerts for Splunk or Elastic. It is useful for detection testing or supplementing EDR, but it is not a managed EDR replacement."
   },
+  "kathaleenprahm/sentinel-edr-lite": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Do not download or run the MSI or PS1 on any production or admin machine; if you want to evaluate it, review the source and release binaries in an isolated sandbox and scan them first.",
+    "fit": 0,
+    "key": "d672cdee03c67ce0",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "security"
+    ],
+    "why": "Claims to be a Python process-monitoring EDR for Windows, but the repo has no detected source language and pushes prebuilt MSI/PS1 release downloads. That pattern is common in malware lures, so treat it as untrusted."
+  },
   "kchristensen/udm-le": {
     "classified_at": "2026-11-01T22:43:52Z",
     "first_step": "Check whether your UniFi OS version already offers built-in Let's Encrypt under Control Plane > Console before installing this; if you still need it, test on a lab device with Let's Encrypt staging.",
@@ -1565,6 +1652,19 @@
       "agent"
     ],
     "why": "Prompt instruction sets for M365 Copilot declarative agents, mostly end-user writing and business roles. Useful to M365 admins as sample agents when piloting Copilot, but they automate no admin task."
+  },
+  "keycloak/keycloak": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Run the Docker image in start-dev mode in a lab, create a test realm, and federate it read-only against a test LDAP/AD or wire one internal app via OIDC.",
+    "fit": 2,
+    "key": "d015ff6bdd319675",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "identity",
+      "security"
+    ],
+    "why": "Self-hosted IAM server providing SSO via OIDC/SAML, user federation (LDAP/AD), MFA and user management. An alternative or broker for internal apps where Okta/Entra aren't used or don't fit."
   },
   "konoe-akitoshi/shumoku": {
     "classified_at": "2026-12-09T18:40:04Z",
@@ -1915,6 +2015,20 @@
     ],
     "why": "Open-source API-driven Apple MDM server for enrolling Macs/iOS devices via DEP and pushing commands, but v1 is in maintenance mode with support ending 2025; NanoMDM is the successor."
   },
+  "microsoft/agent-governance-toolkit": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Install it in a test Python environment and wrap a harmless read-only tool with a deny-destructive YAML policy to review the audit trail output.",
+    "fit": 1,
+    "key": "84bf794f5c61966a",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "security",
+      "agent",
+      "automation"
+    ],
+    "why": "Policy enforcement and audit logging layer for AI agent tool calls. Useful if IT is putting guardrails around agents that touch admin systems, but it is a developer framework, not an admin tool."
+  },
   "microsoft/mcp": {
     "classified_at": "2026-11-02T00:16:40Z",
     "first_step": "Install the Azure MCP Server locally and point it at a sandbox subscription with a Reader-only role to test resource queries.",
@@ -2017,14 +2131,14 @@
     "why": "Official PowerShell modules for Microsoft Graph, used to script Entra ID users and groups, Intune devices, Exchange/Teams data and compliance tasks across Microsoft 365."
   },
   "mjmirza/app-store-compliance": {
-    "classified_at": "2026-12-09T18:40:04Z",
-    "first_step": "Not applicable to IT administration. If a dev team asks about it, clone it and run the guard script against a test app folder; it does not modify the app.",
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "If your team builds mobile apps, run the guard script read-only against a copy of an app project folder and review the findings.",
     "fit": 0,
-    "key": "c6005c51b4e4b224",
+    "key": "a354852c89ca14ef",
     "readonly_mode": null,
     "status": "scored",
     "tags": [],
-    "why": "A pre-submission checker and playbook for mobile app developers to avoid App Store and Google Play rejections. It does not cover device management, identity, or any other IT administration work."
+    "why": "A pre-submission scanner and playbook for iOS and Android app developers checking App Store and Google Play rejection risks. It does not cover identity, endpoint management or SaaS administration tasks."
   },
   "mthcht/awesome-lists": {
     "classified_at": "2026-11-01T21:02:05Z",
@@ -2200,14 +2314,16 @@
     "why": "Collects Active Directory objects (users, groups, GPOs, ADCS) into BloodHound JSON for attack-path analysis, useful for AD security audits and hardening reviews."
   },
   "nimbra-mail/desktop": {
-    "classified_at": "2026-12-15T12:01:45Z",
-    "first_step": "No administrative pilot is needed. If users request it, review the app's OAuth consent and app-password requirements against your M365/Google Workspace policies.",
-    "fit": 0,
-    "key": "19209c80c140abf6",
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Install it on a test machine with a sandbox Microsoft 365 or Google Workspace account and review the OAuth consent scopes it requests.",
+    "fit": 1,
+    "key": "6ae4c2b82c5c22e0",
     "readonly_mode": null,
     "status": "scored",
-    "tags": [],
-    "why": "A personal desktop email client for Gmail, Microsoft 365 and IMAP/JMAP. It is an end-user productivity app, not a tool for administering tenants, devices or users."
+    "tags": [
+      "saas"
+    ],
+    "why": "A desktop email client for Gmail, Microsoft 365, IMAP and JMAP. It is an end-user productivity app rather than an admin tool, though IT may need to evaluate it for OAuth app consent and supported-client policy."
   },
   "normation/rudder": {
     "classified_at": "2026-11-01T21:02:05Z",
@@ -2238,6 +2354,18 @@
       "network"
     ],
     "why": "Terraform module that applies CIS and AWS FSBP baseline controls to AWS accounts: CloudTrail, Config, GuardDuty, SecurityHub, IAM password policy, and default VPC lockdown. Useful for IT teams that own AWS accounts."
+  },
+  "nvidia/garak": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Install via pip in an isolated environment and run a single probe family (e.g. probes.encoding) against a small local Hugging Face model to see the report format.",
+    "fit": 1,
+    "key": "d0221ce0a821c4a6",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "security"
+    ],
+    "why": "Scans LLMs and LLM-backed apps for prompt injection, jailbreaks and data leakage. Useful mainly if IT security is assessing internal chatbots or AI tools before rollout, not for day-to-day admin."
   },
   "oauth2-proxy/oauth2-proxy": {
     "classified_at": "2026-11-01T22:43:52Z",
@@ -2648,6 +2776,19 @@
     ],
     "why": "Native tmux-style terminal multiplexer for Windows, useful for keeping persistent multi-pane PowerShell sessions during remote admin work over SSH. It does not manage any IT platform itself."
   },
+  "pulumi/pulumi": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Install the CLI, write a small stack against a sandbox cloud account or test tenant, and run `pulumi preview` to see planned changes without applying them.",
+    "fit": 2,
+    "key": "f143f52ac7e96f59",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "automation",
+      "network"
+    ],
+    "why": "General IaC engine for codifying cloud infrastructure in TypeScript, Python, Go, or C#. Its registry includes providers for some IT platforms, such as Okta and Azure AD, but it is mainly aimed at cloud and DevOps work."
+  },
   "pythops/oryx": {
     "classified_at": "2026-11-01T21:02:05Z",
     "first_step": "Install the binary on a non-production Linux VM with kernel 6.10+ and run 'sudo oryx' to observe traffic without enabling any firewall rules.",
@@ -2700,30 +2841,32 @@
     "why": "A personal menu bar/taskbar network monitor with per-app bandwidth, router stats (UniFi, OpenWrt, Fritzbox), DNS switching and a VPN client. It is handy for troubleshooting a single machine but is not a fleet management tool."
   },
   "raphire/win11debloat": {
-    "classified_at": "2026-11-01T22:43:52Z",
-    "first_step": "Run it with command-line parameters on a disposable Windows VM snapshot to see which changes it applies before using it in any image or Intune deployment.",
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Run it in Custom Mode on a disposable Windows VM with a restore point, export the settings, and compare against existing Intune/GPO baselines before any fleet use.",
     "fit": 2,
-    "key": "0d99c5bab71f2759",
+    "key": "e4a6e2d8492bff7f",
     "readonly_mode": null,
     "status": "scored",
     "tags": [
       "endpoint",
-      "automation"
+      "automation",
+      "security"
     ],
-    "why": "PowerShell script to strip preinstalled apps, disable telemetry/Copilot and set UI defaults on Windows 10/11, with CLI params, audit-mode support and exportable settings for image prep."
+    "why": "PowerShell script that removes preinstalled Windows apps, disables telemetry/ads/Copilot, and configures settings; CLI, Sysprep mode and config export help standardize Windows images."
   },
   "reconmap/reconmap": {
-    "classified_at": "2026-11-01T22:43:52Z",
-    "first_step": "Run it locally with docker compose and scan only a lab host you own using the built-in Nmap and testssl parsers, with a local Ollama model.",
-    "fit": 1,
-    "key": "e17e52ba1c1210d7",
-    "readonly_mode": null,
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Run docker compose up locally and scan a lab host you own, or try the live demo before pointing it at production assets.",
+    "fit": 2,
+    "key": "968274aed83dbc41",
+    "readonly_mode": true,
     "status": "scored",
     "tags": [
       "security",
-      "agent"
+      "agent",
+      "automation"
     ],
-    "why": "Pentest engagement management platform that runs scanners like Nmap and testssl, parses their output into findings and writes reports. It is aimed at infosec and MSSP teams more than day-to-day IT admin work."
+    "why": "Self-hosted pentest and vulnerability-scanning platform that runs Nmap, Nuclei, Trivy and others, consolidates findings and generates reports. Useful for in-house security teams, less so for core sysadmin work."
   },
   "rmbolger/posh-acme": {
     "classified_at": "2026-11-01T21:02:05Z",
@@ -2895,6 +3038,19 @@
       "network"
     ],
     "why": "Emulates Ubiquiti's AI Key/AI Port so UniFi Protect gets local semantic search, event descriptions and detections on third-party cameras. This is physical-security camera tooling, mostly homelab, and unofficial."
+  },
+  "semaphoreui/semaphore": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Run the Docker image with SQLite in a lab, then add a harmless read-only PowerShell or Ansible fact-gathering template against a test host.",
+    "fit": 2,
+    "key": "0066179bb758ff06",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "automation",
+      "network"
+    ],
+    "why": "Self-hosted web UI and API for running and scheduling Ansible playbooks, Terraform/OpenTofu, PowerShell and Bash scripts with access control and failure notifications. Useful for centralizing IT runbooks."
   },
   "sharepoint/sp-dev-docs": {
     "classified_at": "2026-10-29T04:39:32Z",
@@ -3474,6 +3630,19 @@
       "network"
     ],
     "why": "Userspace WireGuard VPN implementation, mainly a building block. The README points most admins to the kernel module or the official Windows and macOS apps instead."
+  },
+  "wmcparla/dragoman": {
+    "classified_at": "2026-12-29T00:12:32Z",
+    "first_step": "Run the container in its default dry-run mode against a lab switch and a test UniFi controller with auto-updates disabled, and check only the port and client display.",
+    "fit": 2,
+    "key": "df30de22288c0b7a",
+    "readonly_mode": null,
+    "status": "scored",
+    "tags": [
+      "network",
+      "automation"
+    ],
+    "why": "Emulates UniFi switches so Cisco, MikroTik, OpenWrt and other switches can be adopted and monitored, with VLAN and port changes on some models, from a UniFi Network controller."
   },
   "xtls/xray-core": {
     "classified_at": "2026-11-01T22:43:52Z",
