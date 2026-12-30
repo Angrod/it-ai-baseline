@@ -1,0 +1,1668 @@
+{
+  "date": "2026-12-30",
+  "fetched_at": "2026-12-30T03:42:36Z",
+  "pages": {
+    "all/daily": [
+      {
+        "period_stars": 2086,
+        "rank": 1,
+        "repo": "0x0funky/agent-sprite-forge"
+      },
+      {
+        "period_stars": 2508,
+        "rank": 2,
+        "repo": "BitterSecurity/Decepticon"
+      },
+      {
+        "period_stars": 1197,
+        "rank": 3,
+        "repo": "Thysrael/Horizon"
+      },
+      {
+        "period_stars": 1877,
+        "rank": 4,
+        "repo": "thisnick/agent-wechat"
+      },
+      {
+        "period_stars": 295,
+        "rank": 5,
+        "repo": "shinyobjectz/raea"
+      },
+      {
+        "period_stars": 280,
+        "rank": 6,
+        "repo": "infiniflow/ragflow"
+      },
+      {
+        "period_stars": 1676,
+        "rank": 7,
+        "repo": "Panniantong/Agent-Reach"
+      },
+      {
+        "period_stars": 1134,
+        "rank": 8,
+        "repo": "mattpocock/skills"
+      },
+      {
+        "period_stars": 561,
+        "rank": 9,
+        "repo": "pbakaus/impeccable"
+      },
+      {
+        "period_stars": 692,
+        "rank": 10,
+        "repo": "HeyPuter/everything"
+      },
+      {
+        "period_stars": 390,
+        "rank": 11,
+        "repo": "NousResearch/hermes-agent"
+      }
+    ],
+    "all/monthly": [
+      {
+        "period_stars": 22629,
+        "rank": 1,
+        "repo": "BitterSecurity/Decepticon"
+      },
+      {
+        "period_stars": 9343,
+        "rank": 2,
+        "repo": "google-gemini/demolab"
+      },
+      {
+        "period_stars": 8607,
+        "rank": 3,
+        "repo": "jesdga95/basalt"
+      },
+      {
+        "period_stars": 32580,
+        "rank": 4,
+        "repo": "BaaRai/ARTEX"
+      },
+      {
+        "period_stars": 78849,
+        "rank": 5,
+        "repo": "stablyai/orca"
+      },
+      {
+        "period_stars": 8715,
+        "rank": 6,
+        "repo": "langbot-app/LangBot"
+      },
+      {
+        "period_stars": 5229,
+        "rank": 7,
+        "repo": "openai/plugins"
+      },
+      {
+        "period_stars": 19330,
+        "rank": 8,
+        "repo": "VoltAgent/awesome-design-md"
+      },
+      {
+        "period_stars": 3807,
+        "rank": 9,
+        "repo": "google-gemini/gemini-skills"
+      },
+      {
+        "period_stars": 10840,
+        "rank": 10,
+        "repo": "mksglu/context-mode"
+      },
+      {
+        "period_stars": 6697,
+        "rank": 11,
+        "repo": "p-e-w/heretic"
+      },
+      {
+        "period_stars": 52290,
+        "rank": 12,
+        "repo": "ccch1mneyyy/dsh-Go"
+      },
+      {
+        "period_stars": 6050,
+        "rank": 13,
+        "repo": "MengTo/Skills"
+      },
+      {
+        "period_stars": 8209,
+        "rank": 14,
+        "repo": "Thysrael/Horizon"
+      },
+      {
+        "period_stars": 12884,
+        "rank": 15,
+        "repo": "thesysdev/openui"
+      },
+      {
+        "period_stars": 1782,
+        "rank": 16,
+        "repo": "wondelai/skills"
+      },
+      {
+        "period_stars": 7580,
+        "rank": 17,
+        "repo": "shanraisshan/claude-code-best-practice"
+      },
+      {
+        "period_stars": 5077,
+        "rank": 18,
+        "repo": "EL4CTEO/blender-skills"
+      },
+      {
+        "period_stars": 2449,
+        "rank": 19,
+        "repo": "Wan-Video/Wan2.2"
+      },
+      {
+        "period_stars": 9082,
+        "rank": 20,
+        "repo": "cursor/plugins"
+      },
+      {
+        "period_stars": 5468,
+        "rank": 21,
+        "repo": "unslothai/unsloth"
+      },
+      {
+        "period_stars": 11848,
+        "rank": 22,
+        "repo": "mvanhorn/last30days-skill"
+      },
+      {
+        "period_stars": 6077,
+        "rank": 23,
+        "repo": "0x0funky/agent-sprite-forge"
+      }
+    ],
+    "all/weekly": [
+      {
+        "period_stars": 7285,
+        "rank": 1,
+        "repo": "Thysrael/Horizon"
+      },
+      {
+        "period_stars": 7007,
+        "rank": 2,
+        "repo": "NVIDIA/NOCA"
+      },
+      {
+        "period_stars": 8120,
+        "rank": 3,
+        "repo": "kalil0321/reverse-api-engineer"
+      },
+      {
+        "period_stars": 5225,
+        "rank": 4,
+        "repo": "0x0funky/agent-sprite-forge"
+      },
+      {
+        "period_stars": 2906,
+        "rank": 5,
+        "repo": "hacksider/Deep-Live-Cam"
+      },
+      {
+        "period_stars": 5743,
+        "rank": 6,
+        "repo": "Leonxlnx/cinetic"
+      },
+      {
+        "period_stars": 3589,
+        "rank": 7,
+        "repo": "google/GNM"
+      },
+      {
+        "period_stars": 8920,
+        "rank": 8,
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "period_stars": 1505,
+        "rank": 9,
+        "repo": "mlflow/mlflow"
+      },
+      {
+        "period_stars": 2379,
+        "rank": 10,
+        "repo": "fastrepl/anarlog"
+      },
+      {
+        "period_stars": 6938,
+        "rank": 11,
+        "repo": "Panniantong/Agent-Reach"
+      },
+      {
+        "period_stars": 1641,
+        "rank": 12,
+        "repo": "Gamer92000/echo-dot-assist"
+      },
+      {
+        "period_stars": 2594,
+        "rank": 13,
+        "repo": "sergebulaev/linkedin-skills"
+      },
+      {
+        "period_stars": 2686,
+        "rank": 14,
+        "repo": "HKUDS/Vibe-Trading"
+      },
+      {
+        "period_stars": 7201,
+        "rank": 15,
+        "repo": "BitterSecurity/Decepticon"
+      },
+      {
+        "period_stars": 1075,
+        "rank": 16,
+        "repo": "anthropics/sandbox-runtime"
+      },
+      {
+        "period_stars": 2132,
+        "rank": 17,
+        "repo": "google/or-tools"
+      },
+      {
+        "period_stars": 3455,
+        "rank": 18,
+        "repo": "opendatalab/MinerU"
+      }
+    ],
+    "go/daily": [
+      {
+        "period_stars": 280,
+        "rank": 1,
+        "repo": "infiniflow/ragflow"
+      },
+      {
+        "period_stars": 1666,
+        "rank": 2,
+        "repo": "BaaRai/ARTEX"
+      },
+      {
+        "period_stars": 9,
+        "rank": 3,
+        "repo": "TencentCloud/CubeSandbox"
+      },
+      {
+        "period_stars": 92,
+        "rank": 4,
+        "repo": "vxcontrol/pentagi"
+      },
+      {
+        "period_stars": 71,
+        "rank": 5,
+        "repo": "RuoJi6/ARTEX"
+      },
+      {
+        "period_stars": 151,
+        "rank": 6,
+        "repo": "t8y2/motty"
+      },
+      {
+        "period_stars": 4,
+        "rank": 7,
+        "repo": "sqlc-dev/sqlc"
+      },
+      {
+        "period_stars": 12,
+        "rank": 8,
+        "repo": "runkids/skillshare"
+      },
+      {
+        "period_stars": 43,
+        "rank": 9,
+        "repo": "meshery/meshery"
+      },
+      {
+        "period_stars": 37,
+        "rank": 10,
+        "repo": "binwiederhier/ntfy"
+      },
+      {
+        "period_stars": 35,
+        "rank": 11,
+        "repo": "jesseduffield/lazygit"
+      },
+      {
+        "period_stars": 54,
+        "rank": 12,
+        "repo": "Tencent/WeKnora"
+      },
+      {
+        "period_stars": 28,
+        "rank": 13,
+        "repo": "gastownhall/beads"
+      },
+      {
+        "period_stars": 29,
+        "rank": 14,
+        "repo": "projectdiscovery/nuclei"
+      },
+      {
+        "period_stars": 45,
+        "rank": 15,
+        "repo": "netbirdio/netbird"
+      },
+      {
+        "period_stars": 65,
+        "rank": 16,
+        "repo": "egoist/mygo"
+      },
+      {
+        "period_stars": 12,
+        "rank": 17,
+        "repo": "chu0119/Pojun"
+      }
+    ],
+    "go/monthly": [
+      {
+        "period_stars": 32580,
+        "rank": 1,
+        "repo": "BaaRai/ARTEX"
+      },
+      {
+        "period_stars": 733,
+        "rank": 2,
+        "repo": "traefik/traefik"
+      },
+      {
+        "period_stars": 6567,
+        "rank": 3,
+        "repo": "avelino/awesome-go"
+      },
+      {
+        "period_stars": 2463,
+        "rank": 4,
+        "repo": "tailscale/tailscale"
+      },
+      {
+        "period_stars": 1074,
+        "rank": 5,
+        "repo": "gofiber/fiber"
+      },
+      {
+        "period_stars": 795,
+        "rank": 6,
+        "repo": "grafana/grafana"
+      },
+      {
+        "period_stars": 4127,
+        "rank": 7,
+        "repo": "multica-ai/multica"
+      },
+      {
+        "period_stars": 1676,
+        "rank": 8,
+        "repo": "syncthing/syncthing"
+      },
+      {
+        "period_stars": 439,
+        "rank": 9,
+        "repo": "k3s-io/k3s"
+      },
+      {
+        "period_stars": 1834,
+        "rank": 10,
+        "repo": "RuoJi6/ARTEX"
+      },
+      {
+        "period_stars": 476,
+        "rank": 11,
+        "repo": "rancher/rancher"
+      },
+      {
+        "period_stars": 1701,
+        "rank": 12,
+        "repo": "aquasecurity/trivy"
+      },
+      {
+        "period_stars": 858,
+        "rank": 13,
+        "repo": "rclone/rclone"
+      },
+      {
+        "period_stars": 2621,
+        "rank": 14,
+        "repo": "GopeedLab/gopeed"
+      },
+      {
+        "period_stars": 155,
+        "rank": 15,
+        "repo": "istio/istio"
+      },
+      {
+        "period_stars": 1402,
+        "rank": 16,
+        "repo": "juanfont/headscale"
+      },
+      {
+        "period_stars": 950,
+        "rank": 17,
+        "repo": "restic/restic"
+      },
+      {
+        "period_stars": 680,
+        "rank": 18,
+        "repo": "navidrome/navidrome"
+      },
+      {
+        "period_stars": 4139,
+        "rank": 19,
+        "repo": "ollama/ollama"
+      },
+      {
+        "period_stars": 1815,
+        "rank": 20,
+        "repo": "infiniflow/ragflow"
+      },
+      {
+        "period_stars": 905,
+        "rank": 21,
+        "repo": "cli/cli"
+      },
+      {
+        "period_stars": 362,
+        "rank": 22,
+        "repo": "fluxcd/flux2"
+      },
+      {
+        "period_stars": 634,
+        "rank": 23,
+        "repo": "gohugoio/hugo"
+      },
+      {
+        "period_stars": 1032,
+        "rank": 24,
+        "repo": "prometheus/prometheus"
+      }
+    ],
+    "go/weekly": [
+      {
+        "period_stars": 2568,
+        "rank": 1,
+        "repo": "alibaba/open-code-review"
+      },
+      {
+        "period_stars": 323,
+        "rank": 2,
+        "repo": "kubernetes/kubernetes"
+      },
+      {
+        "period_stars": 584,
+        "rank": 3,
+        "repo": "HuskerMinion/techo5"
+      },
+      {
+        "period_stars": 1436,
+        "rank": 4,
+        "repo": "armanlife/arman-vpn-client"
+      },
+      {
+        "period_stars": 118,
+        "rank": 5,
+        "repo": "gin-gonic/gin"
+      },
+      {
+        "period_stars": 310,
+        "rank": 6,
+        "repo": "gohugoio/hugo"
+      },
+      {
+        "period_stars": 161,
+        "rank": 7,
+        "repo": "go-gitea/gitea"
+      },
+      {
+        "period_stars": 42,
+        "rank": 8,
+        "repo": "pingcap/tidb"
+      },
+      {
+        "period_stars": 620,
+        "rank": 9,
+        "repo": "margbug01/OpenBar"
+      },
+      {
+        "period_stars": 137,
+        "rank": 10,
+        "repo": "hashicorp/terraform"
+      },
+      {
+        "period_stars": 91,
+        "rank": 11,
+        "repo": "etcd-io/etcd"
+      },
+      {
+        "period_stars": 34,
+        "rank": 12,
+        "repo": "cockroachdb/cockroach"
+      },
+      {
+        "period_stars": 471,
+        "rank": 13,
+        "repo": "golang/go"
+      },
+      {
+        "period_stars": 318,
+        "rank": 14,
+        "repo": "misakano7545/workbuddy2api-panel"
+      },
+      {
+        "period_stars": 31,
+        "rank": 15,
+        "repo": "jaegertracing/jaeger"
+      },
+      {
+        "period_stars": 20,
+        "rank": 16,
+        "repo": "go-gorm/gorm"
+      },
+      {
+        "period_stars": 126,
+        "rank": 17,
+        "repo": "evanw/esbuild"
+      },
+      {
+        "period_stars": 74,
+        "rank": 18,
+        "repo": "podman-container-tools/podman"
+      },
+      {
+        "period_stars": 29,
+        "rank": 19,
+        "repo": "rancher/rancher"
+      },
+      {
+        "period_stars": 25,
+        "rank": 20,
+        "repo": "pulumi/pulumi"
+      },
+      {
+        "period_stars": 147,
+        "rank": 21,
+        "repo": "traefik/traefik"
+      }
+    ],
+    "hcl/daily": [
+      {
+        "period_stars": 0,
+        "rank": 1,
+        "repo": "terraform-aws-modules/terraform-aws-vpc"
+      },
+      {
+        "period_stars": 1,
+        "rank": 2,
+        "repo": "terraform-aws-modules/terraform-aws-eks"
+      },
+      {
+        "period_stars": 1,
+        "rank": 3,
+        "repo": "semgrep/semgrep-rules"
+      },
+      {
+        "period_stars": 0,
+        "rank": 4,
+        "repo": "bridgecrewio/checkov-action"
+      },
+      {
+        "period_stars": 0,
+        "rank": 5,
+        "repo": "terraform-google-modules/terraform-google-project-factory"
+      },
+      {
+        "period_stars": 0,
+        "rank": 6,
+        "repo": "terraform-aws-modules/terraform-aws-rds-aurora"
+      },
+      {
+        "period_stars": 0,
+        "rank": 7,
+        "repo": "chainguard-images/images"
+      },
+      {
+        "period_stars": 0,
+        "rank": 8,
+        "repo": "cloudposse/terraform-aws-elasticache-redis"
+      },
+      {
+        "period_stars": 0,
+        "rank": 9,
+        "repo": "terraform-google-modules/terraform-google-service-accounts"
+      },
+      {
+        "period_stars": 0,
+        "rank": 10,
+        "repo": "terraform-google-modules/terraform-google-network"
+      },
+      {
+        "period_stars": 0,
+        "rank": 11,
+        "repo": "terraform-google-modules/terraform-google-sql-db"
+      }
+    ],
+    "hcl/monthly": [
+      {
+        "period_stars": 25,
+        "rank": 1,
+        "repo": "GoogleCloudPlatform/cloud-foundation-fabric"
+      },
+      {
+        "period_stars": 2,
+        "rank": 2,
+        "repo": "terraform-google-modules/terraform-google-kubernetes-engine"
+      },
+      {
+        "period_stars": 9,
+        "rank": 3,
+        "repo": "terraform-aws-modules/terraform-aws-vpc"
+      },
+      {
+        "period_stars": 37,
+        "rank": 4,
+        "repo": "semgrep/semgrep-rules"
+      },
+      {
+        "period_stars": 19,
+        "rank": 5,
+        "repo": "terraform-aws-modules/terraform-aws-eks"
+      },
+      {
+        "period_stars": 0,
+        "rank": 6,
+        "repo": "terraform-aws-modules/terraform-aws-rds-aurora"
+      },
+      {
+        "period_stars": 0,
+        "rank": 7,
+        "repo": "terraform-google-modules/terraform-google-project-factory"
+      },
+      {
+        "period_stars": 0,
+        "rank": 8,
+        "repo": "terraform-google-modules/terraform-google-network"
+      },
+      {
+        "period_stars": 0,
+        "rank": 9,
+        "repo": "cloudposse/terraform-aws-ecs-container-definition"
+      }
+    ],
+    "hcl/weekly": [
+      {
+        "period_stars": 0,
+        "rank": 1,
+        "repo": "terraform-aws-modules/terraform-aws-vpc"
+      },
+      {
+        "period_stars": 0,
+        "rank": 2,
+        "repo": "bridgecrewio/checkov-action"
+      },
+      {
+        "period_stars": 10,
+        "rank": 3,
+        "repo": "semgrep/semgrep-rules"
+      },
+      {
+        "period_stars": 4,
+        "rank": 4,
+        "repo": "GoogleCloudPlatform/cloud-foundation-fabric"
+      },
+      {
+        "period_stars": 0,
+        "rank": 5,
+        "repo": "GoogleCloudPlatform/terraform-google-cloud-armor"
+      },
+      {
+        "period_stars": 0,
+        "rank": 6,
+        "repo": "terraform-google-modules/terraform-google-network"
+      },
+      {
+        "period_stars": 4,
+        "rank": 7,
+        "repo": "piyushsachdeva/Terraform-Full-Course-Aws"
+      },
+      {
+        "period_stars": 0,
+        "rank": 8,
+        "repo": "cloudposse/terraform-aws-ecs-container-definition"
+      },
+      {
+        "period_stars": 0,
+        "rank": 9,
+        "repo": "terraform-google-modules/terraform-google-log-export"
+      },
+      {
+        "period_stars": 2,
+        "rank": 10,
+        "repo": "sidpalas/devops-directive-terraform-course"
+      },
+      {
+        "period_stars": 0,
+        "rank": 11,
+        "repo": "cloudposse/terraform-aws-vpc"
+      }
+    ],
+    "powershell/daily": [
+      {
+        "period_stars": 232,
+        "rank": 1,
+        "repo": "Raphire/Win11Debloat"
+      },
+      {
+        "period_stars": 34,
+        "rank": 2,
+        "repo": "zhaoxuya520/reverse-skill"
+      },
+      {
+        "period_stars": 1,
+        "rank": 3,
+        "repo": "actions/runner-images"
+      },
+      {
+        "period_stars": 0,
+        "rank": 4,
+        "repo": "ScoopInstaller/Main"
+      },
+      {
+        "period_stars": 7,
+        "rank": 5,
+        "repo": "Orange-Cyberdefense/GOAD"
+      },
+      {
+        "period_stars": 1,
+        "rank": 6,
+        "repo": "auto-yui-patch/fiddler-everywhere-patch-automated"
+      },
+      {
+        "period_stars": 30,
+        "rank": 7,
+        "repo": "Atlas-OS/Atlas"
+      },
+      {
+        "period_stars": 0,
+        "rank": 8,
+        "repo": "actions/python-versions"
+      }
+    ],
+    "powershell/monthly": [
+      {
+        "period_stars": 3657,
+        "rank": 1,
+        "repo": "Raphire/Win11Debloat"
+      },
+      {
+        "period_stars": 2684,
+        "rank": 2,
+        "repo": "ChrisTitusTech/winutil"
+      },
+      {
+        "period_stars": 277,
+        "rank": 3,
+        "repo": "Orange-Cyberdefense/GOAD"
+      },
+      {
+        "period_stars": 313,
+        "rank": 4,
+        "repo": "dhicoc/dsh-reverse-skill"
+      },
+      {
+        "period_stars": 22,
+        "rank": 5,
+        "repo": "ScoopInstaller/Extras"
+      },
+      {
+        "period_stars": 708,
+        "rank": 6,
+        "repo": "Atlas-OS/Atlas"
+      },
+      {
+        "period_stars": 12,
+        "rank": 7,
+        "repo": "ScoopInstaller/Main"
+      },
+      {
+        "period_stars": 75,
+        "rank": 8,
+        "repo": "microsoft/hve-core"
+      },
+      {
+        "period_stars": 151,
+        "rank": 9,
+        "repo": "ScoopInstaller/Scoop"
+      },
+      {
+        "period_stars": 25,
+        "rank": 10,
+        "repo": "MicrosoftDocs/PowerShell-Docs"
+      },
+      {
+        "period_stars": 4,
+        "rank": 11,
+        "repo": "KopterBuzz/NOMNOM"
+      },
+      {
+        "period_stars": 4,
+        "rank": 12,
+        "repo": "secretGeek/AwesomeCSV"
+      },
+      {
+        "period_stars": 27,
+        "rank": 13,
+        "repo": "yazdipour/unlimited-ticktick-windows"
+      }
+    ],
+    "powershell/weekly": [
+      {
+        "period_stars": 620,
+        "rank": 1,
+        "repo": "ChrisTitusTech/winutil"
+      },
+      {
+        "period_stars": 5,
+        "rank": 2,
+        "repo": "ScoopInstaller/Extras"
+      },
+      {
+        "period_stars": 79,
+        "rank": 3,
+        "repo": "zoicware/RemoveWindowsAI"
+      },
+      {
+        "period_stars": 952,
+        "rank": 4,
+        "repo": "Raphire/Win11Debloat"
+      },
+      {
+        "period_stars": 2,
+        "rank": 5,
+        "repo": "ScoopInstaller/Main"
+      },
+      {
+        "period_stars": 0,
+        "rank": 6,
+        "repo": "microsoft/CSS-Exchange"
+      },
+      {
+        "period_stars": 0,
+        "rank": 7,
+        "repo": "Sitecore/docker-images"
+      },
+      {
+        "period_stars": 0,
+        "rank": 8,
+        "repo": "dotnet/machinelearning-samples"
+      },
+      {
+        "period_stars": 234,
+        "rank": 9,
+        "repo": "Atlas-OS/Atlas"
+      },
+      {
+        "period_stars": 1,
+        "rank": 10,
+        "repo": "KopterBuzz/NOMNOM"
+      },
+      {
+        "period_stars": 2,
+        "rank": 11,
+        "repo": "microsoft/AL"
+      },
+      {
+        "period_stars": 3,
+        "rank": 12,
+        "repo": "dataplat/dbatools"
+      },
+      {
+        "period_stars": 15,
+        "rank": 13,
+        "repo": "actions/runner-images"
+      },
+      {
+        "period_stars": 37,
+        "rank": 14,
+        "repo": "ScoopInstaller/Scoop"
+      },
+      {
+        "period_stars": 6,
+        "rank": 15,
+        "repo": "MicrosoftDocs/PowerShell-Docs"
+      }
+    ],
+    "python/daily": [
+      {
+        "period_stars": 2086,
+        "rank": 1,
+        "repo": "0x0funky/agent-sprite-forge"
+      },
+      {
+        "period_stars": 2508,
+        "rank": 2,
+        "repo": "BitterSecurity/Decepticon"
+      },
+      {
+        "period_stars": 1197,
+        "rank": 3,
+        "repo": "Thysrael/Horizon"
+      },
+      {
+        "period_stars": 1676,
+        "rank": 4,
+        "repo": "Panniantong/Agent-Reach"
+      },
+      {
+        "period_stars": 390,
+        "rank": 5,
+        "repo": "NousResearch/hermes-agent"
+      },
+      {
+        "period_stars": 401,
+        "rank": 6,
+        "repo": "bytedance/deer-flow"
+      },
+      {
+        "period_stars": 216,
+        "rank": 7,
+        "repo": "Alishahryar1/free-claude-code"
+      },
+      {
+        "period_stars": 864,
+        "rank": 8,
+        "repo": "OpenBMB/VoxCPM"
+      },
+      {
+        "period_stars": 103,
+        "rank": 9,
+        "repo": "google/langextract"
+      },
+      {
+        "period_stars": 268,
+        "rank": 10,
+        "repo": "usestrix/strix"
+      },
+      {
+        "period_stars": 480,
+        "rank": 11,
+        "repo": "yushui2022/Moltskin-Browser"
+      },
+      {
+        "period_stars": 1025,
+        "rank": 12,
+        "repo": "opendatalab/MinerU"
+      },
+      {
+        "period_stars": 62,
+        "rank": 13,
+        "repo": "ComposioHQ/awesome-claude-skills"
+      },
+      {
+        "period_stars": 161,
+        "rank": 14,
+        "repo": "0x4m4/hexstrike-ai"
+      },
+      {
+        "period_stars": 24,
+        "rank": 15,
+        "repo": "MatthewPDingle/GTOpen"
+      }
+    ],
+    "python/monthly": [
+      {
+        "period_stars": 22629,
+        "rank": 1,
+        "repo": "BitterSecurity/Decepticon"
+      },
+      {
+        "period_stars": 8715,
+        "rank": 2,
+        "repo": "langbot-app/LangBot"
+      },
+      {
+        "period_stars": 3807,
+        "rank": 3,
+        "repo": "google-gemini/gemini-skills"
+      },
+      {
+        "period_stars": 6697,
+        "rank": 4,
+        "repo": "p-e-w/heretic"
+      },
+      {
+        "period_stars": 8209,
+        "rank": 5,
+        "repo": "Thysrael/Horizon"
+      },
+      {
+        "period_stars": 5077,
+        "rank": 6,
+        "repo": "EL4CTEO/blender-skills"
+      },
+      {
+        "period_stars": 2449,
+        "rank": 7,
+        "repo": "Wan-Video/Wan2.2"
+      },
+      {
+        "period_stars": 5468,
+        "rank": 8,
+        "repo": "unslothai/unsloth"
+      },
+      {
+        "period_stars": 11848,
+        "rank": 9,
+        "repo": "mvanhorn/last30days-skill"
+      },
+      {
+        "period_stars": 6077,
+        "rank": 10,
+        "repo": "0x0funky/agent-sprite-forge"
+      },
+      {
+        "period_stars": 20433,
+        "rank": 11,
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "period_stars": 5532,
+        "rank": 12,
+        "repo": "sickn33/agentic-awesome-skills"
+      },
+      {
+        "period_stars": 2562,
+        "rank": 13,
+        "repo": "jundot/omlx"
+      },
+      {
+        "period_stars": 2789,
+        "rank": 14,
+        "repo": "commaai/openpilot"
+      },
+      {
+        "period_stars": 5712,
+        "rank": 15,
+        "repo": "HKUDS/Vibe-Trading"
+      },
+      {
+        "period_stars": 11869,
+        "rank": 16,
+        "repo": "anthropics/skills"
+      },
+      {
+        "period_stars": 11647,
+        "rank": 17,
+        "repo": "NousResearch/hermes-agent"
+      },
+      {
+        "period_stars": 5642,
+        "rank": 18,
+        "repo": "ethanplusai/sellbird"
+      },
+      {
+        "period_stars": 2585,
+        "rank": 19,
+        "repo": "bradautomates/claude-video"
+      },
+      {
+        "period_stars": 618,
+        "rank": 20,
+        "repo": "forcedotcom/sf-skills"
+      },
+      {
+        "period_stars": 922,
+        "rank": 21,
+        "repo": "MervinPraison/PraisonAI"
+      },
+      {
+        "period_stars": 7311,
+        "rank": 22,
+        "repo": "zhouxiaoka/autoclip"
+      }
+    ],
+    "python/weekly": [
+      {
+        "period_stars": 7285,
+        "rank": 1,
+        "repo": "Thysrael/Horizon"
+      },
+      {
+        "period_stars": 7007,
+        "rank": 2,
+        "repo": "NVIDIA/NOCA"
+      },
+      {
+        "period_stars": 8120,
+        "rank": 3,
+        "repo": "kalil0321/reverse-api-engineer"
+      },
+      {
+        "period_stars": 5225,
+        "rank": 4,
+        "repo": "0x0funky/agent-sprite-forge"
+      },
+      {
+        "period_stars": 2906,
+        "rank": 5,
+        "repo": "hacksider/Deep-Live-Cam"
+      },
+      {
+        "period_stars": 3589,
+        "rank": 6,
+        "repo": "google/GNM"
+      },
+      {
+        "period_stars": 8920,
+        "rank": 7,
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "period_stars": 1505,
+        "rank": 8,
+        "repo": "mlflow/mlflow"
+      },
+      {
+        "period_stars": 6938,
+        "rank": 9,
+        "repo": "Panniantong/Agent-Reach"
+      },
+      {
+        "period_stars": 2594,
+        "rank": 10,
+        "repo": "sergebulaev/linkedin-skills"
+      },
+      {
+        "period_stars": 2686,
+        "rank": 11,
+        "repo": "HKUDS/Vibe-Trading"
+      },
+      {
+        "period_stars": 7201,
+        "rank": 12,
+        "repo": "BitterSecurity/Decepticon"
+      },
+      {
+        "period_stars": 3455,
+        "rank": 13,
+        "repo": "opendatalab/MinerU"
+      },
+      {
+        "period_stars": 540,
+        "rank": 14,
+        "repo": "pydantic/pydantic"
+      },
+      {
+        "period_stars": 603,
+        "rank": 15,
+        "repo": "DenisSergeevitch/ex-ussr-kinship-research"
+      },
+      {
+        "period_stars": 400,
+        "rank": 16,
+        "repo": "pytorch/pytorch"
+      },
+      {
+        "period_stars": 154,
+        "rank": 17,
+        "repo": "wagtail/wagtail"
+      },
+      {
+        "period_stars": 1349,
+        "rank": 18,
+        "repo": "google/skills"
+      },
+      {
+        "period_stars": 1438,
+        "rank": 19,
+        "repo": "NVIDIA/warp"
+      },
+      {
+        "period_stars": 209,
+        "rank": 20,
+        "repo": "lcy362/agnes-video-generator"
+      },
+      {
+        "period_stars": 1800,
+        "rank": 21,
+        "repo": "sickn33/agentic-awesome-skills"
+      }
+    ],
+    "shell/daily": [
+      {
+        "period_stars": 1134,
+        "rank": 1,
+        "repo": "mattpocock/skills"
+      },
+      {
+        "period_stars": 315,
+        "rank": 2,
+        "repo": "msitarzewski/agency-agents"
+      },
+      {
+        "period_stars": 584,
+        "rank": 3,
+        "repo": "obra/superpowers"
+      },
+      {
+        "period_stars": 179,
+        "rank": 4,
+        "repo": "wondelai/skills"
+      },
+      {
+        "period_stars": 159,
+        "rank": 5,
+        "repo": "Donchitos/Claude-Code-Game-Studios"
+      },
+      {
+        "period_stars": 29,
+        "rank": 6,
+        "repo": "rawfilejson/awesome-osint-arsenal"
+      },
+      {
+        "period_stars": 14,
+        "rank": 7,
+        "repo": "Marker284/yandex-station-extended"
+      },
+      {
+        "period_stars": 15,
+        "rank": 8,
+        "repo": "VoltAgent/awesome-claude-code-subagents"
+      },
+      {
+        "period_stars": 5,
+        "rank": 9,
+        "repo": "Mr-MIBonk/M.I.B._More-Incredible-Bash"
+      },
+      {
+        "period_stars": 11,
+        "rank": 10,
+        "repo": "VivaLaVent/ps5-bazzite-deck"
+      },
+      {
+        "period_stars": 12,
+        "rank": 11,
+        "repo": "open-saas-directory/awesome-native-macosx-apps"
+      },
+      {
+        "period_stars": 4,
+        "rank": 12,
+        "repo": "chefranov/mhi2-au37x-carplay"
+      },
+      {
+        "period_stars": 22,
+        "rank": 13,
+        "repo": "kholia/OSX-KVM"
+      },
+      {
+        "period_stars": 18,
+        "rank": 14,
+        "repo": "nvm-sh/nvm"
+      }
+    ],
+    "shell/monthly": [
+      {
+        "period_stars": 1782,
+        "rank": 1,
+        "repo": "wondelai/skills"
+      },
+      {
+        "period_stars": 5418,
+        "rank": 2,
+        "repo": "obsidianmd/obsidian-skills"
+      },
+      {
+        "period_stars": 18136,
+        "rank": 3,
+        "repo": "obra/superpowers"
+      },
+      {
+        "period_stars": 26360,
+        "rank": 4,
+        "repo": "mattpocock/skills"
+      },
+      {
+        "period_stars": 315,
+        "rank": 5,
+        "repo": "cloudflare/skills"
+      },
+      {
+        "period_stars": 240,
+        "rank": 6,
+        "repo": "addyosmani/web-quality-skills"
+      },
+      {
+        "period_stars": 234,
+        "rank": 7,
+        "repo": "Dammyjay93/interface-design"
+      },
+      {
+        "period_stars": 811,
+        "rank": 8,
+        "repo": "VoltAgent/awesome-claude-code-subagents"
+      },
+      {
+        "period_stars": 262,
+        "rank": 9,
+        "repo": "termux/termux-packages"
+      },
+      {
+        "period_stars": 470,
+        "rank": 10,
+        "repo": "dockur/macos"
+      },
+      {
+        "period_stars": 730,
+        "rank": 11,
+        "repo": "rawfilejson/awesome-osint-arsenal"
+      },
+      {
+        "period_stars": 312,
+        "rank": 12,
+        "repo": "InfinityLoop1308/PipePipe"
+      },
+      {
+        "period_stars": 410,
+        "rank": 13,
+        "repo": "a2aproject/A2A"
+      },
+      {
+        "period_stars": 127,
+        "rank": 14,
+        "repo": "hq450/fancyss"
+      },
+      {
+        "period_stars": 7779,
+        "rank": 15,
+        "repo": "msitarzewski/agency-agents"
+      },
+      {
+        "period_stars": 372,
+        "rank": 16,
+        "repo": "d3/d3"
+      }
+    ],
+    "shell/weekly": [
+      {
+        "period_stars": 331,
+        "rank": 1,
+        "repo": "nvm-sh/nvm"
+      },
+      {
+        "period_stars": 875,
+        "rank": 2,
+        "repo": "wondelai/skills"
+      },
+      {
+        "period_stars": 90,
+        "rank": 3,
+        "repo": "d3/d3"
+      },
+      {
+        "period_stars": 1052,
+        "rank": 4,
+        "repo": "Donchitos/Claude-Code-Game-Studios"
+      },
+      {
+        "period_stars": 88,
+        "rank": 5,
+        "repo": "EpicGames/unreal-engine-skills-for-claude-code-plugin"
+      },
+      {
+        "period_stars": 393,
+        "rank": 6,
+        "repo": "ohmyzsh/ohmyzsh"
+      },
+      {
+        "period_stars": 61,
+        "rank": 7,
+        "repo": "Dammyjay93/interface-design"
+      },
+      {
+        "period_stars": 79,
+        "rank": 8,
+        "repo": "Marker284/yandex-station-extended"
+      },
+      {
+        "period_stars": 78,
+        "rank": 9,
+        "repo": "InfinityLoop1308/PipePipe"
+      },
+      {
+        "period_stars": 363,
+        "rank": 10,
+        "repo": "omacom/omarchy"
+      },
+      {
+        "period_stars": 5361,
+        "rank": 11,
+        "repo": "mattpocock/skills"
+      },
+      {
+        "period_stars": 232,
+        "rank": 12,
+        "repo": "pi-hole/pi-hole"
+      },
+      {
+        "period_stars": 57,
+        "rank": 13,
+        "repo": "termux/termux-packages"
+      },
+      {
+        "period_stars": 6,
+        "rank": 14,
+        "repo": "omacom/omarchy-pkgs"
+      }
+    ],
+    "swift/daily": [
+      {
+        "period_stars": 87,
+        "rank": 1,
+        "repo": "LiveContainer/LiveContainer"
+      },
+      {
+        "period_stars": 19,
+        "rank": 2,
+        "repo": "altstoreio/AltStore"
+      },
+      {
+        "period_stars": 11,
+        "rank": 3,
+        "repo": "ProjectClash/Clash-Client"
+      },
+      {
+        "period_stars": 39,
+        "rank": 4,
+        "repo": "fxgl/steamac"
+      },
+      {
+        "period_stars": 49,
+        "rank": 5,
+        "repo": "sw33tLie/macshot"
+      },
+      {
+        "period_stars": 12,
+        "rank": 6,
+        "repo": "rooootdev/lara"
+      },
+      {
+        "period_stars": 30,
+        "rank": 7,
+        "repo": "lingyired/status-trio"
+      },
+      {
+        "period_stars": 3,
+        "rank": 8,
+        "repo": "gnachman/iTerm2"
+      },
+      {
+        "period_stars": 12,
+        "rank": 9,
+        "repo": "onehumanbeing/esp32-iphone-agent"
+      },
+      {
+        "period_stars": 18,
+        "rank": 10,
+        "repo": "openai/tart"
+      },
+      {
+        "period_stars": 74,
+        "rank": 11,
+        "repo": "jaywcjlove/awesome-mac"
+      },
+      {
+        "period_stars": 46,
+        "rank": 12,
+        "repo": "FrizzleM/SideInstaller"
+      }
+    ],
+    "swift/monthly": [
+      {
+        "period_stars": 2472,
+        "rank": 1,
+        "repo": "jaywcjlove/awesome-mac"
+      },
+      {
+        "period_stars": 180,
+        "rank": 2,
+        "repo": "TelegramMessenger/telegram-macos"
+      },
+      {
+        "period_stars": 251,
+        "rank": 3,
+        "repo": "swiftlang/swift"
+      },
+      {
+        "period_stars": 308,
+        "rank": 4,
+        "repo": "TelegramMessenger/Telegram-iOS"
+      },
+      {
+        "period_stars": 1039,
+        "rank": 5,
+        "repo": "momenbasel/PureMac"
+      },
+      {
+        "period_stars": 1132,
+        "rank": 6,
+        "repo": "seemoo-lab/openhaystack"
+      },
+      {
+        "period_stars": 1013,
+        "rank": 7,
+        "repo": "FrizzleM/SideInstaller"
+      },
+      {
+        "period_stars": 824,
+        "rank": 8,
+        "repo": "apple/container"
+      },
+      {
+        "period_stars": 4013,
+        "rank": 9,
+        "repo": "xtool-org/xtool"
+      },
+      {
+        "period_stars": 24,
+        "rank": 10,
+        "repo": "apple/swift-nio"
+      },
+      {
+        "period_stars": 1403,
+        "rank": 11,
+        "repo": "LiveContainer/LiveContainer"
+      },
+      {
+        "period_stars": 90,
+        "rank": 12,
+        "repo": "yonaskolb/XcodeGen"
+      },
+      {
+        "period_stars": 157,
+        "rank": 13,
+        "repo": "FluidInference/FluidAudio"
+      },
+      {
+        "period_stars": 267,
+        "rank": 14,
+        "repo": "rxhanson/Rectangle"
+      },
+      {
+        "period_stars": 380,
+        "rank": 15,
+        "repo": "vsouza/awesome-ios"
+      },
+      {
+        "period_stars": 167,
+        "rank": 16,
+        "repo": "osaurus-ai/osaurus"
+      }
+    ],
+    "swift/weekly": [
+      {
+        "period_stars": 57,
+        "rank": 1,
+        "repo": "TelegramMessenger/telegram-macos"
+      },
+      {
+        "period_stars": 137,
+        "rank": 2,
+        "repo": "apple/container"
+      },
+      {
+        "period_stars": 305,
+        "rank": 3,
+        "repo": "momenbasel/PureMac"
+      },
+      {
+        "period_stars": 110,
+        "rank": 4,
+        "repo": "altstoreio/AltStore"
+      },
+      {
+        "period_stars": 427,
+        "rank": 5,
+        "repo": "LiveContainer/LiveContainer"
+      },
+      {
+        "period_stars": 5,
+        "rank": 6,
+        "repo": "element-hq/element-x-ios"
+      },
+      {
+        "period_stars": 260,
+        "rank": 7,
+        "repo": "utmapp/UTM"
+      },
+      {
+        "period_stars": 763,
+        "rank": 8,
+        "repo": "xtool-org/xtool"
+      },
+      {
+        "period_stars": 108,
+        "rank": 9,
+        "repo": "ProjectClash/Clash-Client"
+      },
+      {
+        "period_stars": 463,
+        "rank": 10,
+        "repo": "wuwangzhang1216/congcong-school"
+      },
+      {
+        "period_stars": 596,
+        "rank": 11,
+        "repo": "jaywcjlove/awesome-mac"
+      },
+      {
+        "period_stars": 177,
+        "rank": 12,
+        "repo": "altic-dev/FluidVoice"
+      },
+      {
+        "period_stars": 44,
+        "rank": 13,
+        "repo": "FluidInference/FluidAudio"
+      }
+    ]
+  }
+}
